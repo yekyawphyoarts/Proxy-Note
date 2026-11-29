@@ -3283,7 +3283,6 @@ proxies:
   username: ''
   udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision-udp443
   name: 🇨🇦 | @WhiteDNS | CA50|1.6MB/s|DNSOK|GPT⁺-JP [WD]
   network: tcp
   port: 443

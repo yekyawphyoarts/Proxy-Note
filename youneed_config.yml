@@ -1,8 +1,8 @@
-# youneed_config.yml — FULL REPLACEMENT 2026-12-01 per Ko's 2026-11-10 standing daily order
-# (all 492 old nodes deleted; replaced with the youneed.win 2026-12-01 post only,
-# update time 2026-12-01 10:21:06; 481 links -> 479 unique proxies:
-# 2 within-post exact dupes dropped, 0 invalid node(s) dropped, 0 parse fails.
-# GeoIP flags via ip-api — tables 1026 + 1029_new + 1106_new + 1110_new + 1111_new + 1112_new + 1113_new + 1114_new + 1115_new + 1116_new + 1117_new + 1118_new + 1119_new + 1120_new + 1122_new + 1124_new + 1127_new + 1128_new + 1201_new;
+# youneed_config.yml — FULL REPLACEMENT 2026-12-03 per Ko's 2026-11-10 standing daily order
+# (all 559 old nodes deleted; replaced with the youneed.win 2026-12-03 post only,
+# update time 2026-12-03 22:20:41; 407 links -> 406 unique proxies:
+# 1 within-post exact dupes dropped, 0 invalid node(s) dropped, 0 parse fails.
+# GeoIP flags via ip-api — tables 1026 + 1029_new + 1106_new + 1110_new + 1111_new + 1112_new + 1113_new + 1114_new + 1115_new + 1116_new + 1117_new + 1118_new + 1119_new + 1120_new + 1122_new + 1124_new + 1127_new + 1128_new + 1201_new + 1202_new + 1203_new;
 # Cloudflare-fronted servers left unflagged in 🌍 Others, never guessed);
 # same structure as mihomo_new_config.yml (ports/sniffer/DNS incl. Quad9 + OpenDNS DoH/groups/rules)
 port: 7890
@@ -49,42 +49,39 @@ proxy-groups:
   - Global - LoadBalance(rr) 🍄
   - 🇺🇸 US
   - 🇳🇱 NL
-  - 🇯🇵 JP
-  - 🇫🇷 FR
-  - 🇸🇬 SG
-  - 🇬🇧 GB
   - 🇩🇪 DE
-  - 🇮🇹 IT
-  - 🇰🇷 KR
-  - 🇨🇦 CA
+  - 🇫🇷 FR
+  - 🇯🇵 JP
   - 🇪🇸 ES
-  - 🇷🇺 RU
-  - 🇧🇾 BY
-  - 🇮🇳 IN
-  - 🇸🇪 SE
+  - 🇬🇧 GB
+  - 🇮🇹 IT
+  - 🇵🇱 PL
+  - 🇸🇬 SG
+  - 🇨🇦 CA
   - 🇨🇭 CH
   - 🇫🇮 FI
   - 🇭🇰 HK
-  - 🇰🇿 KZ
+  - 🇧🇾 BY
+  - 🇮🇳 IN
+  - 🇰🇷 KR
+  - 🇸🇪 SE
+  - 🇷🇺 RU
   - 🇷🇴 RO
   - 🇦🇪 AE
-  - 🇳🇪 NE
+  - 🇦🇹 AT
   - 🇧🇷 BR
-  - 🇮🇪 IE
-  - 🇱🇻 LV
-  - 🇳🇬 NG
-  - 🇵🇱 PL
   - 🇹🇷 TR
   - 🇿🇦 ZA
   - 🇦🇱 AL
-  - 🇦🇹 AT
   - 🇧🇬 BG
-  - 🇪🇪 EE
+  - 🇪🇬 EG
   - 🇮🇩 ID
-  - 🇱🇾 LY
+  - 🇮🇪 IE
+  - 🇰🇿 KZ
+  - 🇱🇹 LT
+  - 🇱🇻 LV
   - 🇲🇾 MY
-  - 🇹🇭 TH
-  - 🇹🇼 TW
+  - 🇳🇪 NE
   - 🇻🇳 VN
   - 🌍 Others
 - name: Global - UrlTest(Tiers) 🥶
@@ -118,13 +115,14 @@ proxy-groups:
   - 🇺🇸 youneed ss 108.181.88.2:443
   - 🇺🇸 youneed ss 67.220.73.247:443
   - 🇺🇸 youneed ss 108.181.9.202:443
+  - 🇺🇸 youneed ss 108.181.133.138:443
   - 🇺🇸 youneed ss 198.98.53.130:443
+  - 🇺🇸 youneed ss 23.230.52.119:42878
   - 🇺🇸 youneed ss 38.99.82.34:443
   - 🇺🇸 youneed ss 156.146.38.168:443
   - 🇺🇸 youneed ss 156.146.38.169:443
   - 🇺🇸 youneed ss 156.146.38.170:443
   - 🇺🇸 youneed ss 173.244.56.6:443
-  - 🇺🇸 youneed ss 173.244.56.9:443
   - 🇺🇸 youneed ss 37.19.198.160:443
   - 🇺🇸 youneed ss 37.19.198.236:443
   - 🇺🇸 youneed ss 37.19.198.243:443
@@ -134,7 +132,6 @@ proxy-groups:
   - 🇺🇸 youneed ss 15.204.247.206:4444
   - 🇺🇸 youneed ss 15.204.247.244:443
   - 🇺🇸 youneed ss 15.204.246.132:7307
-  - 🇺🇸 youneed ss 38.128.66.32:19999
   - 🇺🇸 youneed ss 137.184.89.151:19999
   - 🇺🇸 youneed ss 149.40.57.133:19999
   - 🇺🇸 youneed ss 149.40.57.134:19999
@@ -153,15 +150,16 @@ proxy-groups:
   - 🇺🇸 youneed ss 38.121.43.18:19999
   - 🇺🇸 youneed ss 38.121.43.225:19999
   - 🇺🇸 youneed ss 38.121.43.231:19999
+  - 🇺🇸 youneed ss 38.128.66.32:19999
   - 🇺🇸 youneed ss 38.22.17.129:19999
   - 🇺🇸 youneed ss 38.22.17.219:19999
-  - 🇺🇸 youneed ss 38.64.138.135:19999
   - 🇺🇸 youneed ss 38.91.100.39:19999
   - 🇺🇸 youneed ss 38.91.107.188:19999
   - 🇺🇸 youneed ss 45.86.51.18:19999
   - 🇺🇸 youneed ss 84.20.27.183:19999
   - 🇺🇸 youneed ss 95.215.201.18:19999
-  - 🇺🇸 youneed ss 45.207.207.25:443
+  - 🇺🇸 youneed ss 15.204.247.124:2375
+  - 🇺🇸 youneed ss 38.64.138.135:19999
   - 🇺🇸 youneed ss 38.143.66.146:19999
   - 🇺🇸 youneed ss 138.197.89.234:28960
   - 🇺🇸 youneed ss 149.40.57.135:19999
@@ -178,91 +176,59 @@ proxy-groups:
   - 🇺🇸 youneed ss 66.163.125.120:19999
   - 🇺🇸 youneed ss 15.204.246.107:8888
   - 🇺🇸 youneed ss 15.204.246.111:5498
-  - 🇺🇸 youneed vmess 38.110.1.246:18000
-  - 🇺🇸 youneed vmess 84.17.41.2:18000
-  - 🇺🇸 youneed vmess 129.146.143.80:48111
+  - 🇺🇸 youneed vmess 67.220.95.3:18000
+  - 🇺🇸 youneed vmess 38.91.107.49:18000
   - 🇺🇸 youneed vmess 67.220.85.46:18000
+  - 🇺🇸 youneed vmess 169.197.142.22:18000
+  - 🇺🇸 youneed vmess 129.146.77.248:39495
+  - 🇺🇸 youneed vmess 84.17.41.2:18000
+  - 🇺🇸 youneed vmess 38.110.1.246:18000
   - 🇺🇸 youneed vless 167.17.69.171:443
-  - 🇺🇸 youneed vless uspanel.unixzone.us:30016
-  - 🇺🇸 youneed vless 216.106.185.158:443
-  - 🇺🇸 youneed vless 3h-unitedstates1.09vpn.com:80
-  - 🇺🇸 youneed vless 185.95.231.156:443
-  - 🇺🇸 youneed vless 15.204.97.195:23576
-  - 🇺🇸 youneed vless 15.204.97.206:23576
-  - 🇺🇸 youneed vless 15.204.97.209:23576
-  - 🇺🇸 youneed vless 2.24.124.64:443
-  - 🇺🇸 youneed vless 67.220.73.204:16016
-  - 🇺🇸 youneed vless 48.103.231.2:443
-  - 🇺🇸 youneed vless 162.35.101.177:443
-  - 🇺🇸 youneed vless 169.40.42.168:443
-  - 🇺🇸 youneed vless 144.31.174.2:2083
+  - 🇺🇸 youneed vless 47.253.226.114:443
+  - 🇺🇸 youneed vless 38.107.232.36:80
+  - 🇺🇸 youneed vless 5.34.178.120:443
+  - 🇺🇸 youneed vless 15.204.97.216:23576
+  - 🇺🇸 youneed vless 18.144.176.31:443
+  - 🇺🇸 youneed vless 207.244.243.12:443
+  - 🇺🇸 youneed vless 45.144.112.55:443
   - 🇺🇸 youneed vless 48.102.174.147:443
-  - 🇺🇸 youneed vless 15.204.97.198:23576
+  - 🇺🇸 youneed vless 2.24.124.64:443
+  - 🇺🇸 youneed vless 169.40.42.231:443
+  - 🇺🇸 youneed vless www.zoom.us:443
+  - 🇺🇸 youneed vless 162.35.101.177:443
+  - 🇺🇸 youneed vless 154.9.227.100:443
+  - 🇺🇸 youneed vless 169.40.42.168:443
+  - 🇺🇸 youneed vless 185.95.231.156:443
   - 🇺🇸 youneed vless 15.204.97.219:23576
   - 🇺🇸 youneed vless 169.40.42.163:443
   - 🇺🇸 youneed vless 169.40.42.202:443
   - 🇺🇸 youneed vless 169.40.42.89:443
-  - 🇺🇸 youneed vless 199.7.140.201:443
-  - 🇺🇸 youneed vless 172.236.231.45:443
-  - 🇺🇸 youneed vless 156.229.167.109:8443
   - 🇺🇸 youneed vless 172.233.129.172:443
   - 🇺🇸 youneed vless 172.236.241.130:443
-  - 🇺🇸 youneed vless 172.235.36.11:443
-  - 🇺🇸 youneed vless 172.233.142.149:443
-  - 🇺🇸 youneed vless 172.236.233.130:443
-  - 🇺🇸 youneed vless 172.236.227.60:443
-  - 🇺🇸 youneed vless 172.235.49.52:443
-  - 🇺🇸 youneed vless 172.236.238.71:443
-  - 🇺🇸 youneed vless 172.233.139.212:443
-  - 🇺🇸 youneed vless 172.235.53.103:443
   - 🇺🇸 youneed vless 172.235.51.71:443
-  - '🇺🇸 youneed vless 172.236.231.45:443 #2'
   - 🇺🇸 youneed vless 172.235.32.253:443
-  - '🇺🇸 youneed vless 172.236.238.71:443 #2'
   - '🇺🇸 youneed vless 172.236.241.130:443 #2'
-  - '🇺🇸 youneed vless 172.235.53.103:443 #2'
   - '🇺🇸 youneed vless 172.235.51.71:443 #2'
-  - '🇺🇸 youneed vless 172.236.227.60:443 #2'
   - '🇺🇸 youneed vless 172.233.129.172:443 #2'
-  - '🇺🇸 youneed vless 172.233.142.149:443 #2'
   - '🇺🇸 youneed vless 172.235.32.253:443 #2'
-  - '🇺🇸 youneed vless 172.235.36.11:443 #2'
-  - '🇺🇸 youneed vless 172.236.233.130:443 #2'
-  - '🇺🇸 youneed vless 172.233.139.212:443 #2'
-  - '🇺🇸 youneed vless 172.235.49.52:443 #2'
-  - 🇺🇸 youneed vless 148.135.86.162:10000
   - 🇺🇸 youneed vless 169.40.42.74:443
-  - 🇺🇸 youneed vless 46.29.255.123:59539
   - 🇺🇸 youneed vless 169.40.42.90:443
-  - 🇺🇸 youneed vless 159.89.87.21:28190
-  - 🇺🇸 youneed vless 15.204.97.216:23576
-  - '🇺🇸 youneed vless 216.106.185.158:443 #2'
-  - 🇺🇸 youneed vless 169.40.42.229:443
-  - 🇺🇸 youneed vless 169.40.42.231:443
-  - 🇺🇸 youneed vless 15.204.97.214:23576
+  - 🇺🇸 youneed vless 216.106.185.158:443
   - 🇺🇸 youneed vless 45.138.100.248:10443
   - 🇺🇸 youneed vless 169.40.42.35:443
-  - 🇺🇸 youneed vless 15.204.97.197:23576
-  - 🇺🇸 youneed vless ww13.levikogjgfdd.ir:23576
   - '🇺🇸 youneed vless 169.40.42.231:443 #2'
-  - 🇺🇸 youneed vless 172.235.40.143:443
-  - 🇺🇸 youneed vless 172.239.67.142:443
   - 🇺🇸 youneed vless 172.235.50.209:443
-  - 🇺🇸 youneed vless 172.233.139.98:443
-  - 🇺🇸 youneed vless 172.236.239.126:443
   - 🇺🇸 youneed vless 45.61.186.3:443
-  - '🇺🇸 youneed vless 169.40.42.229:443 #2'
-  - '🇺🇸 youneed vless 15.204.97.198:23576 #2'
-  - '🇺🇸 youneed vless 172.239.67.142:443 #2'
-  - '🇺🇸 youneed vless 172.236.239.126:443 #2'
+  - 🇺🇸 youneed vless 169.40.42.229:443
   - '🇺🇸 youneed vless 172.235.50.209:443 #2'
-  - '🇺🇸 youneed vless 172.233.139.98:443 #2'
+  - 🇺🇸 youneed trojan 12.217.32.106:443
 - name: 🇳🇱 NL
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
+  - 🇳🇱 youneed ss 77.221.132.206:24759
   - 🇳🇱 youneed ss 193.29.139.147:8080
   - 🇳🇱 youneed ss 193.29.139.198:8080
   - 🇳🇱 youneed ss 193.29.139.223:8080
@@ -272,7 +238,6 @@ proxy-groups:
   - 🇳🇱 youneed ss 82.38.31.180:8080
   - 🇳🇱 youneed ss 82.38.31.181:8080
   - 🇳🇱 youneed ss 82.38.31.184:8080
-  - 🇳🇱 youneed ss 82.38.31.185:8080
   - 🇳🇱 youneed ss 82.38.31.186:8080
   - 🇳🇱 youneed ss 82.38.31.187:8080
   - 🇳🇱 youneed ss 82.38.31.189:8080
@@ -295,9 +260,6 @@ proxy-groups:
   - 🇳🇱 youneed ss 82.38.31.214:8080
   - 🇳🇱 youneed ss 82.38.31.216:8080
   - 🇳🇱 youneed ss 82.38.31.217:8080
-  - 🇳🇱 youneed ss 82.38.31.218:8080
-  - 🇳🇱 youneed ss 82.38.31.219:8080
-  - 🇳🇱 youneed ss 82.38.31.220:8080
   - 🇳🇱 youneed ss 193.29.139.168:8080
   - 🇳🇱 youneed ss 178.83.185.156:8080
   - 🇳🇱 youneed ss 193.29.139.235:443
@@ -320,81 +282,55 @@ proxy-groups:
   - 🇳🇱 youneed ss 82.38.31.156:8080
   - 🇳🇱 youneed ss 82.38.31.157:8080
   - 🇳🇱 youneed ss 216.172.144.199:40643
+  - 🇳🇱 youneed vless 147.45.61.144:443
   - 🇳🇱 youneed vless 167.17.70.66:443
   - 🇳🇱 youneed vless 163.172.214.188:80
   - 🇳🇱 youneed vless fr-free.fastestrelay.com:443
-  - 🇳🇱 youneed vless 86.54.28.75:443
-  - 🇳🇱 youneed vless 51.158.206.20:23576
-  - 🇳🇱 youneed vless 51.158.206.26:23576
-  - 🇳🇱 youneed vless 51.158.206.80:23576
   - 🇳🇱 youneed vless 87.199.205.28:443
-  - 🇳🇱 youneed vless 152.70.58.201:443
-  - 🇳🇱 youneed vless 79.182.39.135:443
+  - 🇳🇱 youneed vless 163.172.213.174:80
+  - 🇳🇱 youneed vless sc-thenetherlands2.09vpn.com:80
+  - 🇳🇱 youneed vless 13.141.36.94:443
+  - 🇳🇱 youneed vless 13.141.37.4:443
   - 🇳🇱 youneed vless 31.77.13.2:443
-  - 🇳🇱 youneed vless nl.alpheratzz.org:8443
-  - 🇳🇱 youneed vless 51.158.206.12:23576
+  - 🇳🇱 youneed vless 31.77.9.66:443
+  - 🇳🇱 youneed vless 48.102.202.183:443
+  - 🇳🇱 youneed vless 79.182.70.123:443
+  - 🇳🇱 youneed vless leviko-nl5056.shopingggg.ir:443
+  - 🇳🇱 youneed vless 79.182.39.135:443
+  - '🇳🇱 youneed vless 87.199.205.28:443 #2'
+  - 🇳🇱 youneed vless 86.54.28.75:443
+  - 🇳🇱 youneed vless 51.158.206.26:23576
   - 🇳🇱 youneed vless 51.158.206.34:23576
-  - 🇳🇱 youneed vless 51.158.206.87:23576
-  - 🇳🇱 youneed vless 51.158.206.93:23576
-  - 🇳🇱 youneed vless 51.158.206.97:23576
-  - 🇳🇱 youneed vless 51.158.206.86:23576
-  - 🇳🇱 youneed vless 51.158.206.8:23576
-  - 🇳🇱 youneed vless 51.158.206.98:23576
-  - 🇳🇱 youneed vless 130.12.242.106:443
-  - 🇳🇱 youneed vless 51.158.206.19:23576
-  - '🇳🇱 youneed vless 51.158.206.20:23576 #2'
-  - 🇳🇱 youneed vless 51.158.206.25:23576
-  - 🇳🇱 youneed vless 51.158.206.29:23576
-  - '🇳🇱 youneed vless 51.158.206.87:23576 #2'
-  - 🇳🇱 youneed vless 51.158.206.96:23576
-  - 🇳🇱 youneed vless 51.158.206.103:23576
   - 🇳🇱 youneed vless free-amsterdam-node-1.cloudwidecdn.com:443
-- name: 🇯🇵 JP
+- name: 🇩🇪 DE
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇯🇵 youneed ss 149.22.87.204:443
-  - 🇯🇵 youneed ss 149.22.87.240:443
-  - 🇯🇵 youneed ss 149.22.87.241:443
-  - 🇯🇵 youneed ss 168.138.205.100:53758
-  - 🇯🇵 youneed ss jpa.123069.xyz:53758
-  - 🇯🇵 youneed vless 172.237.14.205:443
-  - 🇯🇵 youneed vless 172.237.27.143:443
-  - 🇯🇵 youneed vless 139.162.91.224:443
-  - 🇯🇵 youneed vless 172.104.86.181:443
-  - 🇯🇵 youneed vless 139.162.101.74:443
-  - 🇯🇵 youneed vless 139.162.91.228:443
-  - 🇯🇵 youneed vless 139.162.91.247:443
-  - '🇯🇵 youneed vless 172.237.27.143:443 #2'
-  - 🇯🇵 youneed vless 172.238.18.103:443
-  - 🇯🇵 youneed vless 172.105.197.24:443
-  - 🇯🇵 youneed vless 172.105.203.15:443
-  - '🇯🇵 youneed vless 172.237.14.205:443 #2'
-  - 🇯🇵 youneed vless 172.237.14.142:443
-  - '🇯🇵 youneed vless 172.104.86.181:443 #2'
-  - '🇯🇵 youneed vless 139.162.101.74:443 #2'
-  - '🇯🇵 youneed vless 172.237.14.142:443 #2'
-  - '🇯🇵 youneed vless 172.105.197.24:443 #2'
-  - '🇯🇵 youneed vless 139.162.91.247:443 #2'
-  - 🇯🇵 youneed vless 139.162.91.182:443
-  - '🇯🇵 youneed vless 172.105.203.15:443 #2'
-  - '🇯🇵 youneed vless 172.238.18.103:443 #2'
-  - '🇯🇵 youneed vless 139.162.91.224:443 #2'
-  - '🇯🇵 youneed vless 139.162.91.228:443 #2'
-  - 🇯🇵 youneed vless 172.105.212.91:443
-  - 🇯🇵 youneed vless 139.162.91.137:443
-  - 🇯🇵 youneed vless 172.105.216.21:443
-  - 🇯🇵 youneed vless 139.162.91.200:443
-  - 🇯🇵 youneed vless 172.104.105.212:443
-  - 🇯🇵 youneed vless 139.162.91.232:443
-  - '🇯🇵 youneed vless 139.162.91.232:443 #2'
-  - '🇯🇵 youneed vless 172.105.216.21:443 #2'
-  - '🇯🇵 youneed vless 139.162.91.182:443 #2'
-  - '🇯🇵 youneed vless 172.104.105.212:443 #2'
-  - '🇯🇵 youneed vless 139.162.91.137:443 #2'
-  - 🇯🇵 youneed vless 139.162.91.192:443
+  - 🇩🇪 youneed ss 57.129.113.16:8388
+  - 🇩🇪 youneed ss 136.176.66.193:443
+  - 🇩🇪 youneed ss leviko-de9126.shopingggg.ir:443
+  - 🇩🇪 youneed ss 213.202.208.199:7001
+  - 🇩🇪 youneed ss 185.176.204.18:19999
+  - 🇩🇪 youneed ss 193.108.116.98:19999
+  - 🇩🇪 youneed ss 178.162.254.38:8388
+  - 🇩🇪 youneed vmess avgobeat.org:443
+  - '🇩🇪 youneed vmess avgobeat.org:443 #2'
+  - 🇩🇪 youneed vless 57.129.41.216:80
+  - 🇩🇪 youneed vless 45.145.56.134:443
+  - 🇩🇪 youneed vless 191.44.118.152:443
+  - 🇩🇪 youneed vless 78.17.215.141:443
+  - 🇩🇪 youneed vless 93.123.101.198:443
+  - 🇩🇪 youneed vless 82.118.19.153:443
+  - 🇩🇪 youneed vless 153.56.229.123:443
+  - 🇩🇪 youneed vless 153.56.231.163:443
+  - 🇩🇪 youneed vless 85.117.240.238:443
+  - 🇩🇪 youneed vless a6225ag.nl22.h1clayd.shop:443
+  - 🇩🇪 youneed vless 230f3cg.nl22.h1clayd.shop:443
+  - 🇩🇪 youneed vless leviko-de6079.shopingggg.ir:443
+  - 🇩🇪 youneed vless 50.117.15.225:443
+  - 🇩🇪 youneed vless lists.soloramtin.cyou:443
 - name: 🇫🇷 FR
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -409,19 +345,127 @@ proxy-groups:
   - 🇫🇷 youneed ss 23.162.152.22:19999
   - 🇫🇷 youneed ss 38.109.228.110:19999
   - 🇫🇷 youneed ss 79.137.99.183:19999
-  - 🇫🇷 youneed vless 136.148.83.70:443
-  - 🇫🇷 youneed vless 136.148.83.71:443
   - 🇫🇷 youneed vless 152.228.162.19:80
-  - 🇫🇷 youneed vless ov-france1.09vpn.com:80
   - 🇫🇷 youneed vless 138.124.70.41:14430
+  - 🇫🇷 youneed vless 161.97.160.224:443
+  - 🇫🇷 youneed vless 196.242.3.9:443
+  - 🇫🇷 youneed vless 145.223.68.58:443
+  - 🇫🇷 youneed vless ov-france1.09vpn.com:80
   - 🇫🇷 youneed vless ww3.levikogjgfdd.ir:443
-  - '🇫🇷 youneed vless ov-france1.09vpn.com:80 #2'
   - 🇫🇷 youneed vless 62.210.91.10:23576
-  - '🇫🇷 youneed vless 136.148.83.70:443 #2'
   - 🇫🇷 youneed vless 152.228.139.33:35108
-  - '🇫🇷 youneed vless 136.148.83.71:443 #2'
   - 🇫🇷 youneed vless 62.210.91.2:23576
   - 🇫🇷 youneed hysteria2 13.36.234.11:443
+- name: 🇯🇵 JP
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇯🇵 youneed ss 149.22.87.204:443
+  - 🇯🇵 youneed ss 149.22.87.240:443
+  - 🇯🇵 youneed ss 149.22.87.241:443
+  - 🇯🇵 youneed ss 168.138.205.100:53758
+  - 🇯🇵 youneed ss jpa.123069.xyz:53758
+  - 🇯🇵 youneed ss 84.247.155.196:443
+  - 🇯🇵 youneed ss 84.247.155.196:80
+  - 🇯🇵 youneed vmess 168.138.43.75:80
+  - 🇯🇵 youneed vless 43.170.8.95:443
+  - 🇯🇵 youneed vless 62.106.75.2:443
+  - 🇯🇵 youneed vless 139.162.91.247:443
+  - 🇯🇵 youneed vless 172.105.197.24:443
+  - '🇯🇵 youneed vless 172.105.197.24:443 #2'
+  - '🇯🇵 youneed vless 139.162.91.247:443 #2'
+  - 🇯🇵 youneed vless 139.162.91.182:443
+  - 🇯🇵 youneed vless 139.162.91.137:443
+  - '🇯🇵 youneed vless 139.162.91.182:443 #2'
+  - '🇯🇵 youneed vless 139.162.91.137:443 #2'
+- name: 🇪🇸 ES
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇪🇸 youneed ss 108.181.121.170:443
+  - 🇪🇸 youneed ss 5.188.181.201:9040
+  - 🇪🇸 youneed ss 5.188.181.201:9031
+  - 🇪🇸 youneed ss 5.188.181.201:9027
+  - 🇪🇸 youneed ss 5.188.181.201:9014
+  - 🇪🇸 youneed ss 5.188.181.201:9003
+  - 🇪🇸 youneed ss 5.188.181.201:9011
+  - 🇪🇸 youneed ss 5.188.181.201:9042
+  - 🇪🇸 youneed ss 5.188.181.201:9037
+  - 🇪🇸 youneed ss 5.188.181.201:9054
+  - 🇪🇸 youneed ss 5.188.181.201:9041
+  - 🇪🇸 youneed ss 5.188.181.201:9025
+  - 🇪🇸 youneed ss 5.188.181.201:9005
+  - 🇪🇸 youneed ss 5.188.181.201:9029
+  - 🇪🇸 youneed vless 145.249.109.248:443
+  - 🇪🇸 youneed vless 196.245.52.178:443
+  - 🇪🇸 youneed vless 196.245.52.183:443
+- name: 🇬🇧 GB
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇬🇧 youneed ss 146.70.61.37:8080
+  - 🇬🇧 youneed ss 66.163.117.245:443
+  - 🇬🇧 youneed ss 141.98.101.178:443
+  - 🇬🇧 youneed ss 141.98.101.181:443
+  - 🇬🇧 youneed ss 141.98.101.182:443
+  - 🇬🇧 youneed ss 158.173.24.73:443
+  - 🇬🇧 youneed ss 94.156.250.148:7001
+  - 🇬🇧 youneed ss 142.202.51.22:19999
+  - 🇬🇧 youneed ss 185.176.206.9:19999
+  - 🇬🇧 youneed ss 198.244.201.129:19999
+  - 🇬🇧 youneed ss 198.244.202.215:19999
+  - 🇬🇧 youneed ss 38.114.120.221:19999
+  - 🇬🇧 youneed ss 82.110.60.9:19999
+  - 🇬🇧 youneed ss 98.98.142.161:8080
+  - 🇬🇧 youneed vless 194.147.88.91:20116
+  - 🇬🇧 youneed vless 136.176.68.34:443
+  - 🇬🇧 youneed vless 82.39.171.12:443
+- name: 🇮🇹 IT
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇮🇹 youneed ss 57.131.27.21:8388
+  - 🇮🇹 youneed ss 202.50.253.18:19999
+  - 🇮🇹 youneed ss 202.50.253.27:19999
+  - 🇮🇹 youneed ss 202.50.253.36:19999
+  - 🇮🇹 youneed ss 202.50.253.45:19999
+  - 🇮🇹 youneed ss 202.50.253.54:19999
+  - 🇮🇹 youneed ss 202.50.253.63:19999
+  - 🇮🇹 youneed ss 202.50.253.72:19999
+  - 🇮🇹 youneed ss 202.50.253.81:19999
+  - 🇮🇹 youneed ss 202.50.253.90:19999
+  - 🇮🇹 youneed ss 202.50.253.99:19999
+  - 🇮🇹 youneed ss 185.164.175.81:19999
+  - 🇮🇹 youneed vless 217.60.57.76:8443
+  - 🇮🇹 youneed vless 82.118.16.187:443
+- name: 🇵🇱 PL
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇵🇱 youneed vless 82.118.22.161:443
+  - 🇵🇱 youneed vless 191.217.253.12:443
+  - 🇵🇱 youneed vless 150.251.113.34:443
+  - 🇵🇱 youneed vless 177.202.76.30:443
+  - 🇵🇱 youneed vless 201.58.139.197:443
+  - 🇵🇱 youneed vless 201.58.178.197:443
+  - 🇵🇱 youneed vless 201.58.178.207:443
+  - 🇵🇱 youneed vless 201.58.190.223:443
+  - 🇵🇱 youneed vless lesson1.schoolpizorbz.xyz:443
+  - 🇵🇱 youneed vless lesson14.schoolpizorbz.xyz:443
+  - 🇵🇱 youneed vless lesson3.schoolpizorbz.xyz:443
+  - 🇵🇱 youneed vless leviko-pl4280.shopingggg.ir:443
+  - 🇵🇱 youneed vless lesson15.schoolpizorbz.xyz:443
+  - 🇵🇱 youneed vless leviko-pl1122.shopingggg.ir:443
 - name: 🇸🇬 SG
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -435,102 +479,13 @@ proxy-groups:
   - 🇸🇬 youneed ss 149.88.107.74:19999
   - 🇸🇬 youneed vmess 149.88.23.202:18000
   - 🇸🇬 youneed vmess ww11.levikogjgfdd.ir:18000
-  - 🇸🇬 youneed vless 139.162.27.96:2096
-  - 🇸🇬 youneed vless 172.104.48.162:443
-  - 🇸🇬 youneed vless 172.104.48.194:443
-  - 🇸🇬 youneed vless 139.162.20.241:443
-  - '🇸🇬 youneed vless 172.104.48.194:443 #2'
-  - '🇸🇬 youneed vless 172.104.48.162:443 #2'
-  - 🇸🇬 youneed vless 172.104.186.185:443
+  - 🇸🇬 youneed vless 172.104.55.246:443
+  - 🇸🇬 youneed vless free.server.darknetlk.com:443
+  - 🇸🇬 youneed vless 140.245.51.48:23508
+  - 🇸🇬 youneed vless 47.84.226.221:443
+  - 🇸🇬 youneed vless 206.206.78.36:443
   - 🇸🇬 youneed vless 5.34.177.164:443
-  - '🇸🇬 youneed vless 139.162.20.241:443 #2'
-  - '🇸🇬 youneed vless 172.104.186.185:443 #2'
-  - 🇸🇬 youneed vless 172.104.186.205:443
-  - 🇸🇬 youneed vless 104.64.220.146:443
   - 🇸🇬 youneed hysteria2 138.2.89.249:443
-- name: 🇬🇧 GB
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇬🇧 youneed ss 146.70.61.37:8080
-  - 🇬🇧 youneed ss 158.173.24.73:443
-  - 🇬🇧 youneed ss 141.98.101.178:443
-  - 🇬🇧 youneed ss 141.98.101.179:443
-  - 🇬🇧 youneed ss 141.98.101.181:443
-  - 🇬🇧 youneed ss 141.98.101.182:443
-  - 🇬🇧 youneed ss 94.156.250.148:7001
-  - 🇬🇧 youneed ss 142.202.51.22:19999
-  - 🇬🇧 youneed ss 185.176.206.9:19999
-  - 🇬🇧 youneed ss 198.244.201.129:19999
-  - 🇬🇧 youneed ss 38.114.120.221:19999
-  - 🇬🇧 youneed ss 82.110.60.9:19999
-  - 🇬🇧 youneed ss 98.98.142.161:8080
-  - 🇬🇧 youneed vmess 57.129.132.223:80
-  - 🇬🇧 youneed vless 138.124.125.193:10444
-  - 🇬🇧 youneed vless 136.176.68.34:443
-  - 🇬🇧 youneed vless 82.39.171.12:443
-- name: 🇩🇪 DE
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇩🇪 youneed ss 57.129.113.16:8388
-  - 🇩🇪 youneed ss 213.202.208.199:7001
-  - 🇩🇪 youneed ss 185.176.204.18:19999
-  - 🇩🇪 youneed ss 193.108.116.98:19999
-  - 🇩🇪 youneed ss 57.129.76.233:19999
-  - 🇩🇪 youneed ss 178.162.254.38:8388
-  - 🇩🇪 youneed vmess 162.19.192.89:16622
-  - 🇩🇪 youneed vmess avgobeat.org:443
-  - '🇩🇪 youneed vmess avgobeat.org:443 #2'
-  - 🇩🇪 youneed vless 191.44.118.152:443
-  - 🇩🇪 youneed vless 78.17.215.141:443
-  - 🇩🇪 youneed vless 93.123.101.198:443
-  - 🇩🇪 youneed vless 77.90.25.145:8450
-  - 🇩🇪 youneed vless 50.117.15.225:443
-  - 🇩🇪 youneed vless lists.soloramtin.cyou:443
-- name: 🇮🇹 IT
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇮🇹 youneed ss 57.131.27.21:8388
-  - 🇮🇹 youneed ss 202.50.253.36:19999
-  - 🇮🇹 youneed ss 185.164.175.81:19999
-  - 🇮🇹 youneed ss 202.50.253.18:19999
-  - 🇮🇹 youneed ss 202.50.253.27:19999
-  - 🇮🇹 youneed ss 202.50.253.45:19999
-  - 🇮🇹 youneed ss 202.50.253.54:19999
-  - 🇮🇹 youneed ss 202.50.253.63:19999
-  - 🇮🇹 youneed ss 202.50.253.72:19999
-  - 🇮🇹 youneed ss 202.50.253.81:19999
-  - 🇮🇹 youneed ss 202.50.253.90:19999
-  - 🇮🇹 youneed ss 202.50.253.99:19999
-  - 🇮🇹 youneed vless 217.60.57.76:8443
-  - 🇮🇹 youneed vless 82.118.16.187:443
-  - 🇮🇹 youneed vless 82.118.16.189:443
-- name: 🇰🇷 KR
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇰🇷 youneed ss 43.203.223.135:8443
-  - 🇰🇷 youneed ss 211.178.105.134:6123
-  - 🇰🇷 youneed ss p141.panda001.net:4652
-  - 🇰🇷 youneed ss 211.233.33.228:8388
-  - 🇰🇷 youneed vmess 140.238.2.250:443
-  - 🇰🇷 youneed vmess 129.154.61.196:800
-  - 🇰🇷 youneed vless 43.155.208.90:443
-  - 🇰🇷 youneed vless 152.69.226.63:25555
-  - 🇰🇷 youneed vless 140.245.78.119:8443
-  - 🇰🇷 youneed vless 47.80.19.173:2053
-  - 🇰🇷 youneed vless w.fugui.us:443
-  - 🇰🇷 youneed hysteria2 152.70.237.123:2053
 - name: 🇨🇦 CA
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -538,48 +493,57 @@ proxy-groups:
   tolerance: 100
   proxies:
   - 🇨🇦 youneed ss 137.184.174.93:8080
+  - 🇨🇦 youneed ss 134.195.198.163:443
   - 🇨🇦 youneed ss 149.22.95.183:443
   - 🇨🇦 youneed ss 51.222.136.236:8882
-  - 🇨🇦 youneed ss 51.79.49.116:8882
   - 🇨🇦 youneed ss 51.222.12.127:445
   - 🇨🇦 youneed ss 51.222.141.125:445
   - 🇨🇦 youneed ss 51.222.155.113:5601
   - 🇨🇦 youneed ss 51.222.200.165:5000
   - 🇨🇦 youneed ss 51.79.85.185:8118
-  - 🇨🇦 youneed ss 134.195.198.163:443
+  - 🇨🇦 youneed ss 51.222.155.32:5003
   - 🇨🇦 youneed vmess 134.195.196.211:18000
-- name: 🇪🇸 ES
+- name: 🇨🇭 CH
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇪🇸 youneed ss 108.181.121.170:443
-  - 🇪🇸 youneed ss 5.188.181.201:9031
-  - 🇪🇸 youneed ss 5.188.181.201:9014
-  - 🇪🇸 youneed ss 5.188.181.201:9003
-  - 🇪🇸 youneed ss 5.188.181.201:9041
-  - 🇪🇸 youneed ss 5.188.181.201:9025
-  - 🇪🇸 youneed ss 5.188.181.201:9005
-  - 🇪🇸 youneed vless 196.245.52.178:443
-  - 🇪🇸 youneed vless 196.245.52.183:443
-  - 🇪🇸 youneed vless 196.245.52.187:443
-- name: 🇷🇺 RU
+  - 🇨🇭 youneed ss 208.69.78.133:443
+  - 🇨🇭 youneed ss leviko-ch0671.shopingggg.ir:443
+  - 🇨🇭 youneed ss 186.190.215.251:19999
+  - 🇨🇭 youneed ss 23.166.88.127:19999
+  - 🇨🇭 youneed ss 79.127.184.104:19999
+  - 🇨🇭 youneed ss 23.166.88.189:19999
+  - 🇨🇭 youneed vless 94.26.35.79:443
+  - 🇨🇭 youneed vless 194.147.173.117:443
+  - 🇨🇭 youneed hysteria2 152.67.75.161:443
+- name: 🇫🇮 FI
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇷🇺 youneed ss 194.87.69.12:18443
-  - 🇷🇺 youneed vless 45.80.69.225:443
-  - 🇷🇺 youneed vless 201.24.116.192:443
-  - 🇷🇺 youneed vless 194.156.117.6:443
-  - 🇷🇺 youneed vless 201.34.129.176:443
-  - 🇷🇺 youneed vless 201.34.129.176:8443
-  - 🇷🇺 youneed vless 196.240.125.12:8443
-  - 🇷🇺 youneed vless 196.240.125.245:8443
-  - 🇷🇺 youneed vless 213.183.53.49:8465
-  - 🇷🇺 youneed trojan msl-fl-100.marshonet.store:8228
+  - 🇫🇮 youneed ss 213.176.92.148:40647
+  - 🇫🇮 youneed vless 45.144.234.157:14430
+  - 🇫🇮 youneed vless 201.58.176.19:443
+  - 🇫🇮 youneed vless 31.77.17.137:443
+  - 🇫🇮 youneed vless 83.143.112.79:443
+  - 🇫🇮 youneed vless lesson10.schoolpizorbz.xyz:443
+  - 🇫🇮 youneed vless 77.90.161.15:443
+- name: 🇭🇰 HK
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇭🇰 youneed vmess 47.244.120.197:44867
+  - 🇭🇰 youneed vmess 47.244.120.197:23026
+  - 🇭🇰 youneed vmess 38.55.96.246:2082
+  - 🇭🇰 youneed vless 8.210.92.38:443
+  - 🇭🇰 youneed vless 156.245.236.104:59317
+  - 🇭🇰 youneed hysteria2 202.146.222.174:443
+  - 🇭🇰 youneed hysteria2 202.146.222.89:443
 - name: 🇧🇾 BY
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -598,12 +562,23 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - 🇮🇳 youneed ss 172.105.39.124:7002
   - 🇮🇳 youneed vmess 152.67.8.205:80
   - 🇮🇳 youneed vless xray-dmr3b3hy-calm-maple-7.cloady.io:443
+  - '🇮🇳 youneed vless xray-dmr3b3hy-calm-maple-7.cloady.io:443 #2'
   - 🇮🇳 youneed vless xray-ikmqcro3-rapid-river-6.cloady.io:443
   - 🇮🇳 youneed vless 13.140.56.100:14430
   - 🇮🇳 youneed vless 178.212.35.198:443
+- name: 🇰🇷 KR
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇰🇷 youneed ss 211.233.33.228:8388
+  - 🇰🇷 youneed vmess 140.238.2.250:443
+  - 🇰🇷 youneed vless 152.69.226.63:25555
+  - 🇰🇷 youneed vless 8.220.198.29:443
+  - 🇰🇷 youneed hysteria2 152.70.237.123:2053
 - name: 🇸🇪 SE
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -612,80 +587,44 @@ proxy-groups:
   proxies:
   - 🇸🇪 youneed ss 138.199.55.243:19999
   - 🇸🇪 youneed vless latvia-1.shared-download.vip:443
-  - 🇸🇪 youneed vless 5.178.109.174:14430
   - 🇸🇪 youneed vless 138.124.86.230:48115
   - 🇸🇪 youneed vless 150.241.87.52:443
   - 🇸🇪 youneed hysteria2 50.7.38.243:443
-- name: 🇨🇭 CH
+- name: 🇷🇺 RU
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇨🇭 youneed ss 186.190.215.251:19999
-  - 🇨🇭 youneed ss 23.166.88.127:19999
-  - 🇨🇭 youneed ss 79.127.184.104:19999
-  - 🇨🇭 youneed ss 23.166.88.189:19999
-  - 🇨🇭 youneed hysteria2 152.67.75.161:443
-- name: 🇫🇮 FI
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇫🇮 youneed ss 213.176.92.148:40647
-  - 🇫🇮 youneed vless 45.144.234.157:14430
-  - 🇫🇮 youneed vless 213.176.92.168:14430
-  - 🇫🇮 youneed vless 201.58.176.19:443
-  - 🇫🇮 youneed vless 83.143.112.79:443
-- name: 🇭🇰 HK
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇭🇰 youneed vmess 47.244.120.197:44867
-  - 🇭🇰 youneed vmess 38.55.96.246:2082
-  - 🇭🇰 youneed hysteria2 202.146.222.174:443
-  - 🇭🇰 youneed hysteria2 202.146.222.89:443
-- name: 🇰🇿 KZ
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇰🇿 youneed vless 196.198.111.166:8443
-  - 🇰🇿 youneed vless 196.198.111.173:8443
-  - '🇰🇿 youneed vless 196.198.111.173:8443 #2'
-  - 🇰🇿 youneed vless 109.248.170.119:13447
+  - 🇷🇺 youneed vless 91.215.43.114:443
+  - 🇷🇺 youneed vless xssite.webredirect.org:443
+  - 🇷🇺 youneed vless 83.141.95.172:443
+  - 🇷🇺 youneed vless 196.240.125.18:8443
 - name: 🇷🇴 RO
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇷🇴 youneed vless 13.141.36.63:443
-  - 🇷🇴 youneed vless 13.141.36.10:443
-  - 🇷🇴 youneed vless 13.141.36.43:443
   - 🇷🇴 youneed vless 46.28.67.55:443
+  - 🇷🇴 youneed vless 13.141.36.10:443
+  - '🇷🇴 youneed vless 13.141.36.10:443 #2'
 - name: 🇦🇪 AE
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇦🇪 youneed vless 84.235.244.108:22573
   - 🇦🇪 youneed vless 95.174.68.188:14430
   - '🇦🇪 youneed vless 95.174.68.188:14430 #2'
-- name: 🇳🇪 NE
+- name: 🇦🇹 AT
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇪 youneed vless 196.196.148.76:443
-  - 🇳🇪 youneed vless 196.196.148.90:443
-  - 🇳🇪 youneed vless 196.196.148.85:443
+  - 🇦🇹 youneed ss 152.53.1.57:8388
+  - 🇦🇹 youneed vless 45.89.105.218:443
 - name: 🇧🇷 BR
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -694,38 +633,6 @@ proxy-groups:
   proxies:
   - 🇧🇷 youneed vless platform109.golnamakcert.top:80
   - 🇧🇷 youneed vless 108.158.198.2:443
-- name: 🇮🇪 IE
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇮🇪 youneed vless 83.141.70.167:443
-  - 🇮🇪 youneed vless 83.141.73.90:443
-- name: 🇱🇻 LV
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇱🇻 youneed vless 195.123.213.28:443
-  - 🇱🇻 youneed vless 94.183.234.245:443
-- name: 🇳🇬 NG
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇳🇬 youneed vless 196.196.149.80:443
-  - '🇳🇬 youneed vless 196.196.149.80:443 #2'
-- name: 🇵🇱 PL
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇵🇱 youneed vless 201.58.178.197:443
-  - 🇵🇱 youneed vless 82.118.22.161:443
 - name: 🇹🇷 TR
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -749,13 +656,6 @@ proxy-groups:
   tolerance: 100
   proxies:
   - 🇦🇱 youneed ss 130.49.189.158:43558
-- name: 🇦🇹 AT
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇦🇹 youneed ss 152.53.1.57:8388
 - name: 🇧🇬 BG
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -763,13 +663,13 @@ proxy-groups:
   tolerance: 100
   proxies:
   - 🇧🇬 youneed vless 195.123.226.21:443
-- name: 🇪🇪 EE
+- name: 🇪🇬 EG
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇪🇪 youneed vless 8a2e72t.nl20.h1clayd.shop:443
+  - 🇪🇬 youneed ss 38.54.59.102:443
 - name: 🇮🇩 ID
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -777,13 +677,34 @@ proxy-groups:
   tolerance: 100
   proxies:
   - 🇮🇩 youneed vless 31.58.212.76:8443
-- name: 🇱🇾 LY
+- name: 🇮🇪 IE
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇱🇾 youneed vless 196.199.122.2:443
+  - 🇮🇪 youneed vless 83.141.73.90:443
+- name: 🇰🇿 KZ
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇰🇿 youneed vless 109.248.170.119:13447
+- name: 🇱🇹 LT
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇱🇹 youneed vless 89.40.0.183:443
+- name: 🇱🇻 LV
+  type: url-test
+  url: http://clients3.google.com/generate_204
+  interval: 300
+  tolerance: 100
+  proxies:
+  - 🇱🇻 youneed vless 195.123.213.28:443
 - name: 🇲🇾 MY
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -791,20 +712,13 @@ proxy-groups:
   tolerance: 100
   proxies:
   - 🇲🇾 youneed vless platform128.golnamakcert.top:80
-- name: 🇹🇭 TH
+- name: 🇳🇪 NE
   type: url-test
   url: http://clients3.google.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇹🇭 youneed vmess 119.46.51.45:37515
-- name: 🇹🇼 TW
-  type: url-test
-  url: http://clients3.google.com/generate_204
-  interval: 300
-  tolerance: 100
-  proxies:
-  - 🇹🇼 youneed vless free.fugui.lol:54075
+  - 🇳🇪 youneed vless 196.196.148.85:443
 - name: 🇻🇳 VN
   type: url-test
   url: http://clients3.google.com/generate_204
@@ -818,16 +732,8 @@ proxy-groups:
   interval: 300
   tolerance: 100
   proxies:
-  - youneed vmess 172.66.0.1:443
-  - youneed vmess sg-vm.5577472.xyz:443
-  - 'youneed vmess sg-vm.5577472.xyz:443 #2'
-  - youneed vmess 104.17.77.77:8443
-  - youneed vless 104.16.244.34:2053
-  - youneed vless www.gov.se:8080
-  - youneed vless 172.64.148.69:443
-  - youneed vless 104.18.109.147:2052
-  - youneed vless 188.114.97.1:443
-  - youneed trojan 104.18.35.86:2096
+  - youneed vless leviko-pl3691.shopingggg.ir:443
+  - youneed vless 104.18.153.10:443
 rules:
 - MATCH,Global ©️
 sniffer:
@@ -877,12 +783,6 @@ proxies:
   port: 443
   cipher: chacha20-ietf-poly1305
   password: 6yzcGxLalx0T
-- name: 🇰🇷 youneed ss 43.203.223.135:8443
-  type: ss
-  server: 43.203.223.135
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: 🇫🇷 youneed ss 23.162.152.245:443
   type: ss
   server: 23.162.152.245
@@ -913,6 +813,12 @@ proxies:
   port: 443
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
+- name: 🇺🇸 youneed ss 108.181.133.138:443
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
 - name: 🇺🇸 youneed ss 198.98.53.130:443
   type: ss
   server: 198.98.53.130
@@ -925,12 +831,30 @@ proxies:
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇳🇱 youneed ss 77.221.132.206:24759
+  type: ss
+  server: 77.221.132.206
+  port: 24759
+  cipher: chacha20-ietf-poly1305
+  password: hCgbUnMaoAfSgvE8IKdnGu
 - name: 🇩🇪 youneed ss 57.129.113.16:8388
   type: ss
   server: 57.129.113.16
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇺🇸 youneed ss 23.230.52.119:42878
+  type: ss
+  server: 23.230.52.119
+  port: 42878
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+- name: 🇨🇦 youneed ss 134.195.198.163:443
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
 - name: 🇳🇱 youneed ss 193.29.139.147:8080
   type: ss
   server: 193.29.139.147
@@ -982,12 +906,6 @@ proxies:
 - name: 🇳🇱 youneed ss 82.38.31.184:8080
   type: ss
   server: 82.38.31.184
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 youneed ss 82.38.31.185:8080
-  type: ss
-  server: 82.38.31.185
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -1123,36 +1041,48 @@ proxies:
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 youneed ss 82.38.31.218:8080
-  type: ss
-  server: 82.38.31.218
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 youneed ss 82.38.31.219:8080
-  type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 youneed ss 82.38.31.220:8080
-  type: ss
-  server: 82.38.31.220
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 youneed ss 193.29.139.168:8080
   type: ss
   server: 193.29.139.168
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
+- name: 🇩🇪 youneed ss 136.176.66.193:443
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+- name: 🇩🇪 youneed ss leviko-de9126.shopingggg.ir:443
+  type: ss
+  server: leviko-de9126.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
 - name: 🇺🇸 youneed ss 38.99.82.34:443
   type: ss
   server: 38.99.82.34
   port: 443
   cipher: chacha20-ietf-poly1305
   password: TyWIy6paiFUX
+- name: 🇬🇧 youneed ss 66.163.117.245:443
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇨🇭 youneed ss 208.69.78.133:443
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: 🇨🇭 youneed ss leviko-ch0671.shopingggg.ir:443
+  type: ss
+  server: leviko-ch0671.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
 - name: 🇳🇱 youneed ss 178.83.185.156:8080
   type: ss
   server: 178.83.185.156
@@ -1243,6 +1173,24 @@ proxies:
   port: 443
   cipher: aes-128-cfb
   password: shadowsocks
+- name: 🇬🇧 youneed ss 141.98.101.178:443
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 youneed ss 141.98.101.181:443
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 youneed ss 141.98.101.182:443
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
 - name: 🇯🇵 youneed ss 149.22.87.204:443
   type: ss
   server: 149.22.87.204
@@ -1309,12 +1257,6 @@ proxies:
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 🇺🇸 youneed ss 173.244.56.9:443
-  type: ss
-  server: 173.244.56.9
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
 - name: 🇺🇸 youneed ss 37.19.198.160:443
   type: ss
   server: 37.19.198.160
@@ -1339,30 +1281,6 @@ proxies:
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 🇬🇧 youneed ss 141.98.101.178:443
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 youneed ss 141.98.101.179:443
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 youneed ss 141.98.101.181:443
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 youneed ss 141.98.101.182:443
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
 - name: 🇯🇵 youneed ss 168.138.205.100:53758
   type: ss
   server: 168.138.205.100
@@ -1375,24 +1293,24 @@ proxies:
   port: 53758
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
-- name: 🇰🇷 youneed ss 211.178.105.134:6123
+- name: 🇪🇸 youneed ss 5.188.181.201:9040
   type: ss
-  server: 211.178.105.134
-  port: 6123
+  server: 5.188.181.201
+  port: 9040
   cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: 🇰🇷 youneed ss p141.panda001.net:4652
-  type: ss
-  server: p141.panda001.net
-  port: 4652
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
+  password: p9z5BVADH2YFs3MN
 - name: 🇪🇸 youneed ss 5.188.181.201:9031
   type: ss
   server: 5.188.181.201
   port: 9031
   cipher: aes-256-cfb
   password: BwcAUZk8hUFAkDGN
+- name: 🇪🇸 youneed ss 5.188.181.201:9027
+  type: ss
+  server: 5.188.181.201
+  port: 9027
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
 - name: 🇪🇸 youneed ss 5.188.181.201:9014
   type: ss
   server: 5.188.181.201
@@ -1405,6 +1323,30 @@ proxies:
   port: 9003
   cipher: aes-256-cfb
   password: JdmRK9gMEqFgs8nP
+- name: 🇪🇸 youneed ss 5.188.181.201:9011
+  type: ss
+  server: 5.188.181.201
+  port: 9011
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇪🇸 youneed ss 5.188.181.201:9042
+  type: ss
+  server: 5.188.181.201
+  port: 9042
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇪🇸 youneed ss 5.188.181.201:9037
+  type: ss
+  server: 5.188.181.201
+  port: 9037
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
+- name: 🇪🇸 youneed ss 5.188.181.201:9054
+  type: ss
+  server: 5.188.181.201
+  port: 9054
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
 - name: 🇪🇸 youneed ss 5.188.181.201:9041
   type: ss
   server: 5.188.181.201
@@ -1423,6 +1365,12 @@ proxies:
   port: 9005
   cipher: aes-256-cfb
   password: ZET59LF6DvCC8KVt
+- name: 🇪🇸 youneed ss 5.188.181.201:9029
+  type: ss
+  server: 5.188.181.201
+  port: 9029
+  cipher: aes-256-cfb
+  password: dU3DSNS8wYPXzEKw
 - name: 🇺🇸 youneed ss 15.204.233.41:8882
   type: ss
   server: 15.204.233.41
@@ -1438,12 +1386,6 @@ proxies:
 - name: 🇨🇦 youneed ss 51.222.136.236:8882
   type: ss
   server: 51.222.136.236
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-- name: 🇨🇦 youneed ss 51.79.49.116:8882
-  type: ss
-  server: 51.79.49.116
   port: 8882
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
@@ -1465,6 +1407,12 @@ proxies:
   port: 443
   cipher: aes-256-gcm
   password: pKEW8JPByTVTLtM
+- name: 🇪🇬 youneed ss 38.54.59.102:443
+  type: ss
+  server: 38.54.59.102
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
 - name: 🇰🇷 youneed ss 211.233.33.228:8388
   type: ss
   server: 211.233.33.228
@@ -1483,12 +1431,18 @@ proxies:
   port: 445
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
-- name: 🇷🇺 youneed ss 194.87.69.12:18443
+- name: 🇯🇵 youneed ss 84.247.155.196:443
   type: ss
-  server: 194.87.69.12
-  port: 18443
+  server: 84.247.155.196
+  port: 443
   cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 youneed ss 84.247.155.196:80
+  type: ss
+  server: 84.247.155.196
+  port: 80
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
 - name: 🇫🇮 youneed ss 213.176.92.148:40647
   type: ss
   server: 213.176.92.148
@@ -1501,12 +1455,6 @@ proxies:
   port: 7307
   cipher: aes-256-gcm
   password: FoOiGlkAA9yPEGP
-- name: 🇮🇳 youneed ss 172.105.39.124:7002
-  type: ss
-  server: 172.105.39.124
-  port: 7002
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
 - name: 🇩🇪 youneed ss 213.202.208.199:7001
   type: ss
   server: 213.202.208.199
@@ -1519,15 +1467,63 @@ proxies:
   port: 7001
   cipher: aes-256-gcm
   password: RexnBgU7EV5ADxG
+- name: 🇮🇹 youneed ss 202.50.253.18:19999
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.27:19999
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 youneed ss 202.50.253.36:19999
   type: ss
   server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 youneed ss 38.128.66.32:19999
+- name: 🇮🇹 youneed ss 202.50.253.45:19999
   type: ss
-  server: 38.128.66.32
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.54:19999
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.63:19999
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.72:19999
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.81:19999
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.90:19999
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 youneed ss 202.50.253.99:19999
+  type: ss
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1705,57 +1701,9 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.18:19999
+- name: 🇬🇧 youneed ss 198.244.202.215:19999
   type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.27:19999
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.45:19999
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.54:19999
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.63:19999
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.72:19999
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.81:19999
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.90:19999
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 youneed ss 202.50.253.99:19999
-  type: ss
-  server: 202.50.253.99
+  server: 198.244.202.215
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1813,6 +1761,12 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 youneed ss 38.128.66.32:19999
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇸 youneed ss 38.22.17.129:19999
   type: ss
   server: 38.22.17.129
@@ -1822,12 +1776,6 @@ proxies:
 - name: 🇺🇸 youneed ss 38.22.17.219:19999
   type: ss
   server: 38.22.17.219
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 youneed ss 38.64.138.135:19999
-  type: ss
-  server: 38.64.138.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1891,24 +1839,30 @@ proxies:
   port: 8118
   cipher: aes-256-gcm
   password: cdBIDV42DCwnfIN
-- name: 🇺🇸 youneed ss 45.207.207.25:443
+- name: 🇺🇸 youneed ss 15.204.247.124:2375
   type: ss
-  server: 45.207.207.25
-  port: 443
+  server: 15.204.247.124
+  port: 2375
   cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
+  password: faBAoD54k87UJG7
+- name: 🇨🇦 youneed ss 51.222.155.32:5003
+  type: ss
+  server: 51.222.155.32
+  port: 5003
+  cipher: aes-256-gcm
+  password: g5MeD6Ft3CWlJId
+- name: 🇺🇸 youneed ss 38.64.138.135:19999
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇱 youneed ss 82.38.31.39:8080
   type: ss
   server: 82.38.31.39
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇨🇦 youneed ss 134.195.198.163:443
-  type: ss
-  server: 134.195.198.163
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
 - name: 🇺🇸 youneed ss 38.143.66.146:19999
   type: ss
   server: 38.143.66.146
@@ -1972,12 +1926,6 @@ proxies:
 - name: 🇺🇸 youneed ss 38.22.17.214:19999
   type: ss
   server: 38.22.17.214
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 youneed ss 57.129.76.233:19999
-  type: ss
-  server: 57.129.76.233
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2065,86 +2013,6 @@ proxies:
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇰🇷 youneed vmess 140.238.2.250:443
-  type: vmess
-  server: 140.238.2.250
-  port: 443
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-  alterId: 0
-  cipher: auto
-- name: youneed vmess 172.66.0.1:443
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🇭🇰 youneed vmess 47.244.120.197:44867
-  type: vmess
-  server: 47.244.120.197
-  port: 44867
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
-- name: 🇬🇧 youneed vmess 57.129.132.223:80
-  type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🇩🇪 youneed vmess 162.19.192.89:16622
-  type: vmess
-  server: 162.19.192.89
-  port: 16622
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-- name: 🇮🇳 youneed vmess 152.67.8.205:80
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-- name: youneed vmess sg-vm.5577472.xyz:443
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    path: /vmess-argo
-    headers:
-      Host: sg-vm.5577472.xyz
 - name: 🇩🇪 youneed vmess avgobeat.org:443
   type: vmess
   server: avgobeat.org
@@ -2159,13 +2027,107 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇺🇸 youneed vmess 38.110.1.246:18000
+- name: 🇰🇷 youneed vmess 140.238.2.250:443
   type: vmess
-  server: 38.110.1.246
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
+- name: 🇭🇰 youneed vmess 47.244.120.197:44867
+  type: vmess
+  server: 47.244.120.197
+  port: 44867
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: 🇭🇰 youneed vmess 47.244.120.197:23026
+  type: vmess
+  server: 47.244.120.197
+  port: 23026
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: 🇮🇳 youneed vmess 152.67.8.205:80
+  type: vmess
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇺🇸 youneed vmess 67.220.95.3:18000
+  type: vmess
+  server: 67.220.95.3
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
+- name: 🇺🇸 youneed vmess 38.91.107.49:18000
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 youneed vmess 67.220.85.46:18000
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 youneed vmess 169.197.142.22:18000
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇺🇸 youneed vmess 129.146.77.248:39495
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+- name: 🇭🇰 youneed vmess 38.55.96.246:2082
+  type: vmess
+  server: 38.55.96.246
+  port: 2082
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess
+- name: 🇯🇵 youneed vmess 168.138.43.75:80
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
 - name: '🇩🇪 youneed vmess avgobeat.org:443 #2'
   type: vmess
   server: avgobeat.org
@@ -2186,23 +2148,13 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇺🇸 youneed vmess 129.146.143.80:48111
+- name: 🇺🇸 youneed vmess 38.110.1.246:18000
   type: vmess
-  server: 129.146.143.80
-  port: 48111
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇭🇰 youneed vmess 38.55.96.246:2082
-  type: vmess
-  server: 38.55.96.246
-  port: 2082
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess
 - name: 🇨🇦 youneed vmess 134.195.196.211:18000
   type: vmess
   server: 134.195.196.211
@@ -2210,41 +2162,6 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 'youneed vmess sg-vm.5577472.xyz:443 #2'
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: sg-vm.5577472.xyz
-  network: ws
-  ws-opts:
-    path: /vmess-argo
-    headers:
-      Host: sg-vm.5577472.xyz
-- name: 🇰🇷 youneed vmess 129.154.61.196:800
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-- name: youneed vmess 104.17.77.77:8443
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 - name: 🇸🇬 youneed vmess 149.88.23.202:18000
   type: vmess
   server: 149.88.23.202
@@ -2259,39 +2176,6 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇺🇸 youneed vmess 67.220.85.46:18000
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇹🇭 youneed vmess 119.46.51.45:37515
-  type: vmess
-  server: 119.46.51.45
-  port: 37515
-  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
-  alterId: 0
-  cipher: auto
-- name: 🇫🇷 youneed vless 136.148.83.70:443
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  encryption: none
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  alpn:
-  - h2
-  - http/1.1
-- name: 🇫🇷 youneed vless 136.148.83.71:443
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  encryption: none
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
 - name: 🇺🇸 youneed vless 167.17.69.171:443
   type: vless
   server: 167.17.69.171
@@ -2314,31 +2198,48 @@ proxies:
   tls: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
-  skip-cert-verify: true
   client-fingerprint: chrome
   reality-opts:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
-- name: 🇺🇸 youneed vless uspanel.unixzone.us:30016
+- name: 🇳🇱 youneed vless 147.45.61.144:443
   type: vless
-  server: uspanel.unixzone.us
-  port: 30016
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
-  encryption: none
-  servername: uspanel.unixzone.us
-  network: ws
-  ws-opts:
-    path: /usserver
-    headers:
-      Host: uspanel.unixzone.us
-- name: 🇺🇸 youneed vless 216.106.185.158:443
-  type: vless
-  server: 216.106.185.158
+  server: 147.45.61.144
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
   encryption: none
   tls: true
-  servername: kuruish.org
+  flow: xtls-rprx-vision
+  servername: s2.frenchymyrsep.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+- name: 🇵🇱 youneed vless 82.118.22.161:443
+  type: vless
+  server: 82.118.22.161
+  port: 443
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+- name: 🇺🇸 youneed vless 47.253.226.114:443
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
 - name: 🇮🇳 youneed vless xray-dmr3b3hy-calm-maple-7.cloady.io:443
   type: vless
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
@@ -2350,61 +2251,59 @@ proxies:
   network: ws
   ws-opts:
     path: /0175469f14317d82
-- name: 🇺🇸 youneed vless 3h-unitedstates1.09vpn.com:80
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+- name: '🇮🇳 youneed vless xray-dmr3b3hy-calm-maple-7.cloady.io:443 #2'
   type: vless
-  server: 3h-unitedstates1.09vpn.com
-  port: 80
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
   encryption: none
-  servername: 3h-unitedstates1.09vpn.com
+  tls: true
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+- name: 🇸🇬 youneed vless 172.104.55.246:443
+  type: vless
+  server: 172.104.55.246
+  port: 443
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+  encryption: none
+  tls: true
+  servername: free.server.darknetlk.com
+- name: 🇸🇬 youneed vless free.server.darknetlk.com:443
+  type: vless
+  server: free.server.darknetlk.com
+  port: 443
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+  encryption: none
+  tls: true
+  servername: free.server.darknetlk.com
+- name: 🇩🇪 youneed vless 57.129.41.216:80
+  type: vless
+  server: 57.129.41.216
+  port: 80
+  uuid: 18535741-e8b3-4b43-9348-785b55936751
+  encryption: none
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇹🇼 youneed vless free.fugui.lol:54075
+- name: 🇺🇸 youneed vless 38.107.232.36:80
   type: vless
-  server: free.fugui.lol
-  port: 54075
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  server: 38.107.232.36
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
   encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: swdist.apple.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
+  network: ws
+  ws-opts:
+    path: /vless/
 - name: 🇧🇾 youneed vless 178.172.227.124:10443
   type: vless
   server: 178.172.227.124
   port: 10443
   uuid: 1af36694-b548-4b18-89a0-bc076eab4ed7
   encryption: none
-- name: 🇺🇸 youneed vless 185.95.231.156:443
-  type: vless
-  server: 185.95.231.156
-  port: 443
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-- name: 🇰🇷 youneed vless 43.155.208.90:443
-  type: vless
-  server: 43.155.208.90
-  port: 443
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: w.fugui.us
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
 - name: 🇮🇳 youneed vless xray-ikmqcro3-rapid-river-6.cloady.io:443
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
@@ -2416,6 +2315,19 @@ proxies:
   network: ws
   ws-opts:
     path: /c54a815e676d9acc
+- name: 🇺🇸 youneed vless 5.34.178.120:443
+  type: vless
+  server: 5.34.178.120
+  port: 443
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
 - name: 🇸🇪 youneed vless latvia-1.shared-download.vip:443
   type: vless
   server: latvia-1.shared-download.vip
@@ -2438,18 +2350,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇫🇷 youneed vless ov-france1.09vpn.com:80
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  encryption: none
-  servername: ov-france1.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
 - name: 🇰🇷 youneed vless 152.69.226.63:25555
   type: vless
   server: 152.69.226.63
@@ -2459,6 +2359,15 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: youneed vless leviko-pl3691.shopingggg.ir:443
+  type: vless
+  server: leviko-pl3691.shopingggg.ir
+  port: 443
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 31tawwo0.virtual-network.lol
 - name: 🇳🇱 youneed vless 167.17.70.66:443
   type: vless
   server: 167.17.70.66
@@ -2470,42 +2379,18 @@ proxies:
   network: ws
   ws-opts:
     path: /700gvl
-- name: 🇷🇺 youneed vless 45.80.69.225:443
+- name: 🇸🇬 youneed vless 140.245.51.48:23508
   type: vless
-  server: 45.80.69.225
-  port: 443
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  server: 140.245.51.48
+  port: 23508
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
   encryption: none
   tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  alpn:
-  - h2
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 youneed vless 201.24.116.192:443
-  type: vless
-  server: 201.24.116.192
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  encryption: none
-  tls: true
-  servername: vps3.nemnogogo.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇦🇪 youneed vless 84.235.244.108:22573
-  type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  encryption: none
-  servername: uae.unixzone.us
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
+  flow: xtls-rprx-vision
+  servername: www.iij.ad.jp
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: b-X0WKbGUh4FDrCf5zMuKOyzPcrpZtkuA1F9JsQxyz4
 - name: 🇳🇱 youneed vless 163.172.214.188:80
   type: vless
   server: 163.172.214.188
@@ -2515,86 +2400,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇷🇴 youneed vless 13.141.36.63:443
-  type: vless
-  server: 13.141.36.63
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-- name: 🇳🇪 youneed vless 196.196.148.76:443
-  type: vless
-  server: 196.196.148.76
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 8a2e72t.nl20.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-- name: 🇳🇪 youneed vless 196.196.148.90:443
-  type: vless
-  server: 196.196.148.90
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 7aa271t.es9.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-- name: 🇳🇬 youneed vless 196.196.149.80:443
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 7aa271t.es1.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
-- name: '🇳🇬 youneed vless 196.196.149.80:443 #2'
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  servername: b3cd32g.es1.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
-    short-id: e7cffac9f8cfb434
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇱🇾 youneed vless 196.199.122.2:443
-  type: vless
-  server: 196.199.122.2
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 7aa271t.es1.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
-    short-id: 42426c882c5fcd41
 - name: 🇳🇱 youneed vless fr-free.fastestrelay.com:443
   type: vless
   server: fr-free.fastestrelay.com
@@ -2606,97 +2411,71 @@ proxies:
   network: ws
   ws-opts:
     path: /700gvl-us-free
-- name: 🇳🇱 youneed vless 86.54.28.75:443
+- name: 🇺🇸 youneed vless 15.204.97.216:23576
   type: vless
-  server: 86.54.28.75
+  server: 15.204.97.216
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: 🇸🇬 youneed vless 47.84.226.221:443
+  type: vless
+  server: 47.84.226.221
   port: 443
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: www.apple.com
+  servername: www.samsung.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
-- name: 🇺🇸 youneed vless 15.204.97.195:23576
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+- name: 🇯🇵 youneed vless 43.170.8.95:443
   type: vless
-  server: 15.204.97.195
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   encryption: none
   tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇺🇸 youneed vless 15.204.97.206:23576
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 youneed vless 62.106.75.2:443
   type: vless
-  server: 15.204.97.206
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 62.106.75.2
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   encryption: none
   tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇺🇸 youneed vless 15.204.97.209:23576
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇭🇰 youneed vless 8.210.92.38:443
   type: vless
-  server: 15.204.97.209
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
+  servername: www.ebay.com
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.20:23576
-  type: vless
-  server: 51.158.206.20
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.26:23576
-  type: vless
-  server: 51.158.206.26
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.80:23576
-  type: vless
-  server: 51.158.206.80
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
 - name: 🇳🇱 youneed vless 87.199.205.28:443
   type: vless
   server: 87.199.205.28
@@ -2709,7 +2488,7 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
+    short-id: dd3519f8d7626e05
 - name: 🇫🇮 youneed vless 45.144.234.157:14430
   type: vless
   server: 45.144.234.157
@@ -2721,33 +2500,6 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- name: 🇷🇺 youneed vless 194.156.117.6:443
-  type: vless
-  server: 194.156.117.6
-  port: 443
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  encryption: none
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  alpn:
-  - h2
-  - http/1.1
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇧🇬 youneed vless 195.123.226.21:443
-  type: vless
-  server: 195.123.226.21
-  port: 443
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
-    short-id: 77bb0d07bddbc832
 - name: 🇮🇳 youneed vless 13.140.56.100:14430
   type: vless
   server: 13.140.56.100
@@ -2771,56 +2523,81 @@ proxies:
     path: /vless
     headers:
       Host: 138.124.70.41
-- name: 🇺🇸 youneed vless 2.24.124.64:443
+- name: 🇵🇱 youneed vless 191.217.253.12:443
   type: vless
-  server: 2.24.124.64
+  server: 191.217.253.12
   port: 443
-  uuid: 719b9354-45e2-4718-8709-d965b64554db
+  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
-    short-id: 9f1fc5a631ef3126
-- name: 🇸🇪 youneed vless 5.178.109.174:14430
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-- name: 🇺🇸 youneed vless 67.220.73.204:16016
-  type: vless
-  server: 67.220.73.204
-  port: 16016
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.apple.com
+  servername: 191.217.253.12
   client-fingerprint: chrome
   reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: 48050fab
-- name: 🇳🇱 youneed vless 152.70.58.201:443
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: 🇷🇺 youneed vless 91.215.43.114:443
   type: vless
-  server: 152.70.58.201
+  server: 91.215.43.114
   port: 443
-  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  encryption: none
+  tls: true
+  servername: session.stream-stars.org
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+    headers:
+      Host: session.stream-stars.org
+- name: 🇺🇸 youneed vless 18.144.176.31:443
+  type: vless
+  server: 18.144.176.31
+  port: 443
+  uuid: 8251213a-d8d8-4386-990e-eb278943292d
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: www.nvidia.com
+  servername: www.amd.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o
+    short-id: 99d2b87fbd
+- name: 🇪🇸 youneed vless 145.249.109.248:443
+  type: vless
+  server: 145.249.109.248
+  port: 443
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: mcsp.67resserv67.info
   client-fingerprint: firefox
   reality-opts:
-    public-key: Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28
-    short-id: 52c723e0fad49689
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+- name: 🇩🇪 youneed vless 45.145.56.134:443
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  encryption: none
+  tls: true
+  servername: de5.omgcloud.ru
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇱🇹 youneed vless 89.40.0.183:443
+  type: vless
+  server: 89.40.0.183
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  encryption: none
+  tls: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
 - name: 🇩🇪 youneed vless 191.44.118.152:443
   type: vless
   server: 191.44.118.152
@@ -2834,19 +2611,6 @@ proxies:
   reality-opts:
     public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
     short-id: b07db271aacb7c23
-- name: 🇮🇪 youneed vless 83.141.70.167:443
-  type: vless
-  server: 83.141.70.167
-  port: 443
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: ch.primarymaster.online
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: 8b8dd8a1c0c468d3
 - name: 🇧🇾 youneed vless 95.128.71.79:14430
   type: vless
   server: 95.128.71.79
@@ -2858,6 +2622,19 @@ proxies:
     path: /vless
     headers:
       Host: 95.128.71.79
+- name: 🇰🇷 youneed vless 8.220.198.29:443
+  type: vless
+  server: 8.220.198.29
+  port: 443
+  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+    short-id: ad9e6079
 - name: 🇦🇪 youneed vless 95.174.68.188:14430
   type: vless
   server: 95.174.68.188
@@ -2870,44 +2647,19 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: youneed vless 104.16.244.34:2053
+- name: 🇺🇸 youneed vless 207.244.243.12:443
   type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  encryption: none
-  tls: true
-  servername: cffq.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: cffq.pages.dev
-- name: youneed vless www.gov.se:8080
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  encryption: none
-  servername: www.gov.se
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇺🇸 youneed vless 48.103.231.2:443
-  type: vless
-  server: 48.103.231.2
+  server: 207.244.243.12
   port: 443
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: ee1-r.bankai.party
+  servername: www.cloudflare.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-    short-id: 457fab2ac885dbe0
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
 - name: 🇩🇪 youneed vless 78.17.215.141:443
   type: vless
   server: 78.17.215.141
@@ -2933,6 +2685,19 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+- name: 🇩🇪 youneed vless 82.118.19.153:443
+  type: vless
+  server: 82.118.19.153
+  port: 443
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
 - name: 🇸🇪 youneed vless 138.124.86.230:48115
   type: vless
   server: 138.124.86.230
@@ -2955,35 +2720,9 @@ proxies:
     path: /vless
     headers:
       Host: 178.172.227.228
-- name: 🇰🇷 youneed vless 140.245.78.119:8443
+- name: 🇫🇷 youneed vless 161.97.160.224:443
   type: vless
-  server: 140.245.78.119
-  port: 8443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  encryption: none
-  tls: true
-  servername: senflarelink-node-4ov84o.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-- name: youneed vless 172.64.148.69:443
-  type: vless
-  server: 172.64.148.69
-  port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  encryption: none
-  tls: true
-  servername: senflarelink-node-h4pioc.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-h4pioc.pages.dev
-- name: 🇫🇷 youneed vless ww3.levikogjgfdd.ir:443
-  type: vless
-  server: ww3.levikogjgfdd.ir
+  server: 161.97.160.224
   port: 443
   uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
   encryption: none
@@ -3000,52 +2739,30 @@ proxies:
   port: 2086
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
   encryption: none
-- name: 🇫🇮 youneed vless 213.176.92.168:14430
+- name: 🇷🇺 youneed vless xssite.webredirect.org:443
   type: vless
-  server: 213.176.92.168
-  port: 14430
-  uuid: ba52cc43-700d-4040-9444-29214c98e6e0
-  encryption: none
-  servername: 213.176.92.168
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 213.176.92.168
-- name: 🇩🇪 youneed vless 77.90.25.145:8450
-  type: vless
-  server: 77.90.25.145
-  port: 8450
-  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+  server: xssite.webredirect.org
+  port: 443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   encryption: none
   tls: true
-  servername: arma2ra.ru
+  servername: xssite.webredirect.org
   network: grpc
   grpc-opts:
-    grpc-service-name: Arma2ra
-- name: youneed vless 104.18.109.147:2052
+    grpc-service-name: grpc-ru
+- name: 🇬🇧 youneed vless 194.147.88.91:20116
   type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🇷🇴 youneed vless 13.141.36.10:443
-  type: vless
-  server: 13.141.36.10
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  server: 194.147.88.91
+  port: 20116
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
   encryption: none
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  servername: betmenvpn.store
+  client-fingerprint: firefox
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
 - name: 🇹🇷 youneed vless 153.56.230.6:443
   type: vless
   server: 153.56.230.6
@@ -3061,21 +2778,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-- name: 🇺🇸 youneed vless 162.35.101.177:443
-  type: vless
-  server: 162.35.101.177
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  encryption: none
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
 - name: 🇳🇪 youneed vless 196.196.148.85:443
   type: vless
   server: 196.196.148.85
@@ -3084,7 +2786,7 @@ proxies:
   encryption: none
   tls: true
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
@@ -3118,31 +2820,29 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: 🇳🇱 youneed vless 79.182.39.135:443
+- name: 🇷🇴 youneed vless 46.28.67.55:443
   type: vless
-  server: 79.182.39.135
+  server: 46.28.67.55
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
   encryption: none
   tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- name: 🇺🇸 youneed vless 169.40.42.168:443
+    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
+    short-id: d06d78e974491b6e
+- name: 🇺🇸 youneed vless 45.144.112.55:443
   type: vless
-  server: 169.40.42.168
+  server: 45.144.112.55
   port: 443
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   encryption: none
   tls: true
   flow: xtls-rprx-vision
   servername: yahoo.com
-  client-fingerprint: ios
+  client-fingerprint: chrome
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
@@ -3155,7 +2855,7 @@ proxies:
   tls: true
   flow: xtls-rprx-vision
   servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
@@ -3172,6 +2872,20 @@ proxies:
   reality-opts:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
+- name: 🇵🇱 youneed vless 150.251.113.34:443
+  type: vless
+  server: 150.251.113.34
+  port: 443
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
+    short-id: 150a627d15154cf2
 - name: 🇮🇹 youneed vless 82.118.16.187:443
   type: vless
   server: 82.118.16.187
@@ -3185,28 +2899,6 @@ proxies:
   reality-opts:
     public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
     short-id: cd6065902eea7a02
-- name: 🇺🇸 youneed vless 144.31.174.2:2083
-  type: vless
-  server: 144.31.174.2
-  port: 2083
-  uuid: e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9
-  encryption: none
-  tls: true
-  servername: onecloudstream.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇧🇷 youneed vless platform109.golnamakcert.top:80
-  type: vless
-  server: platform109.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: platform109.halalkhor.info
 - name: 🇲🇾 youneed vless platform128.golnamakcert.top:80
   type: vless
   server: platform128.golnamakcert.top
@@ -3218,54 +2910,142 @@ proxies:
     path: /platform128
     headers:
       Host: platform128.halalkhor.info
-- name: 🇬🇧 youneed vless 138.124.125.193:10444
+- name: 🇫🇷 youneed vless 196.242.3.9:443
   type: vless
-  server: 138.124.125.193
-  port: 10444
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  server: 196.242.3.9
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  encryption: none
+  tls: true
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
+- name: 🇸🇬 youneed vless 206.206.78.36:443
+  type: vless
+  server: 206.206.78.36
+  port: 443
+  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: ads.x5.ru
-  client-fingerprint: safari
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: 8debcf36f1cc69ff
-- name: 🇷🇺 youneed vless 201.34.129.176:443
+    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
+    short-id: 133a3f10a1581047
+- name: 🇳🇱 youneed vless 163.172.213.174:80
   type: vless
-  server: 201.34.129.176
-  port: 443
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  server: 163.172.213.174
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
   encryption: none
-  tls: true
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 youneed vless 201.34.129.176:8443
+  servername: SC-TheNetherlands2.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇳🇱 youneed vless sc-thenetherlands2.09vpn.com:80
   type: vless
-  server: 201.34.129.176
-  port: 8443
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  server: sc-thenetherlands2.09vpn.com
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
   encryption: none
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇴 youneed vless 13.141.36.43:443
+  servername: SC-TheNetherlands2.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇳🇱 youneed vless 13.141.36.94:443
   type: vless
-  server: 13.141.36.43
+  server: 13.141.36.94
   port: 443
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: 6bf329t.nl18.h1clayd.click
+  servername: e293c7t.us3.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+- name: 🇳🇱 youneed vless 13.141.37.4:443
+  type: vless
+  server: 13.141.37.4
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 6bf329t.nl22.h1clayd.shop
   client-fingerprint: chrome
   reality-opts:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
     short-id: 92aee92130b46fe2
+- name: 🇩🇪 youneed vless 153.56.229.123:443
+  type: vless
+  server: 153.56.229.123
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 0d0f87t.pl9.h1clayd.click
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
+    short-id: 9735c9b8cc6b0277
+- name: 🇩🇪 youneed vless 153.56.231.163:443
+  type: vless
+  server: 153.56.231.163
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 6bf329t.nl22.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+- name: 🇵🇱 youneed vless 177.202.76.30:443
+  type: vless
+  server: 177.202.76.30
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson14.schoolpizorbz.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+- name: 🇵🇱 youneed vless 201.58.139.197:443
+  type: vless
+  server: 201.58.139.197
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 6bf329t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: 92aee92130b46fe2
+- name: 🇫🇮 youneed vless 201.58.176.19:443
+  type: vless
+  server: 201.58.176.19
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson9.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
 - name: 🇵🇱 youneed vless 201.58.178.197:443
   type: vless
   server: 201.58.178.197
@@ -3275,10 +3055,36 @@ proxies:
   tls: true
   flow: xtls-rprx-vision
   servername: lesson4.schoolpizorbz.xyz
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
     short-id: 0df067145606c0b0
+- name: 🇵🇱 youneed vless 201.58.178.207:443
+  type: vless
+  server: 201.58.178.207
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson2.schoolpizorbz.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: fd417540c0fab072
+- name: 🇵🇱 youneed vless 201.58.190.223:443
+  type: vless
+  server: 201.58.190.223
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson7.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
+    short-id: 2e3656d5425ca623
 - name: 🇳🇱 youneed vless 31.77.13.2:443
   type: vless
   server: 31.77.13.2
@@ -3292,6 +3098,45 @@ proxies:
   reality-opts:
     public-key: I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q
     short-id: afd0d3b703f1ed70
+- name: 🇫🇮 youneed vless 31.77.17.137:443
+  type: vless
+  server: 31.77.17.137
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson6.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kEtGermhVoTO4QWTy88C6Y52xDqOyR9f3bxR2oWqUA8
+    short-id: 32772060abd44e31
+- name: 🇳🇱 youneed vless 31.77.9.66:443
+  type: vless
+  server: 31.77.9.66
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson36.schoolpizorbz.xyz
+  client-fingerprint: qq
+  reality-opts:
+    public-key: Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM
+    short-id: db0ba51484982eb2
+- name: 🇦🇹 youneed vless 45.89.105.218:443
+  type: vless
+  server: 45.89.105.218
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: e293c7t.us3.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
 - name: 🇺🇸 youneed vless 48.102.174.147:443
   type: vless
   server: 48.102.174.147
@@ -3305,6 +3150,19 @@ proxies:
   reality-opts:
     public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
     short-id: 4e1a1a1c3d18869e
+- name: 🇳🇱 youneed vless 48.102.202.183:443
+  type: vless
+  server: 48.102.202.183
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson178.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo
+    short-id: 5167e6149ceb3334
 - name: 🇹🇷 youneed vless 6bf329t.nl22.h1clayd.shop:443
   type: vless
   server: 6bf329t.nl22.h1clayd.shop
@@ -3314,10 +3172,168 @@ proxies:
   tls: true
   flow: xtls-rprx-vision
   servername: 6bf329t.nl22.h1clayd.shop
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
     short-id: 92aee92130b46fe2
+- name: 🇳🇱 youneed vless 79.182.70.123:443
+  type: vless
+  server: 79.182.70.123
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: f2b773t.nl12.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SB5NkiJAVAUvgtYdPgv9OyrPay4EJqxhCYZxHK8pBwQ
+    short-id: b1174b48b937c151
+- name: 🇮🇪 youneed vless 83.141.73.90:443
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+    short-id: 449f801b009f33f4
+- name: 🇷🇺 youneed vless 83.141.95.172:443
+  type: vless
+  server: 83.141.95.172
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: da5d47t.ch5.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+    short-id: 72e12fcf01e0bd79
+- name: 🇫🇮 youneed vless 83.143.112.79:443
+  type: vless
+  server: 83.143.112.79
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+- name: 🇩🇪 youneed vless 85.117.240.238:443
+  type: vless
+  server: 85.117.240.238
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 0d0f87t.pl9.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
+    short-id: 9735c9b8cc6b0277
+- name: 🇨🇭 youneed vless 94.26.35.79:443
+  type: vless
+  server: 94.26.35.79
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: da5d47t.ch5.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+    short-id: 72e12fcf01e0bd79
+- name: 🇩🇪 youneed vless a6225ag.nl22.h1clayd.shop:443
+  type: vless
+  server: a6225ag.nl22.h1clayd.shop
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  servername: a6225ag.nl22.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8
+    short-id: eb65f78c05ca55ff
+  network: grpc
+  grpc-opts:
+    grpc-service-name: a8925b14bd1b
+- name: 🇵🇱 youneed vless lesson1.schoolpizorbz.xyz:443
+  type: vless
+  server: lesson1.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+- name: 🇫🇮 youneed vless lesson10.schoolpizorbz.xyz:443
+  type: vless
+  server: lesson10.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+- name: 🇵🇱 youneed vless lesson14.schoolpizorbz.xyz:443
+  type: vless
+  server: lesson14.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson14.schoolpizorbz.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+- name: 🇵🇱 youneed vless lesson3.schoolpizorbz.xyz:443
+  type: vless
+  server: lesson3.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson3.schoolpizorbz.xyz
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
+    short-id: fda0df7561508080
+- name: 🇵🇱 youneed vless leviko-pl4280.shopingggg.ir:443
+  type: vless
+  server: leviko-pl4280.shopingggg.ir
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
 - name: 🇸🇪 youneed vless 150.241.87.52:443
   type: vless
   server: 150.241.87.52
@@ -3330,57 +3346,20 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-- name: 🇰🇿 youneed vless 196.198.111.166:8443
+- name: 🇫🇷 youneed vless 145.223.68.58:443
   type: vless
-  server: 196.198.111.166
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  server: 145.223.68.58
+  port: 443
+  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
   encryption: none
   tls: true
   flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: 🇰🇿 youneed vless 196.198.111.173:8443
-  type: vless
-  server: 196.198.111.173
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: '🇰🇿 youneed vless 196.198.111.173:8443 #2'
-  type: vless
-  server: 196.198.111.173
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-  alpn:
-  - h2
-  - http/1.1
-- name: 🇷🇺 youneed vless 196.240.125.12:8443
-  type: vless
-  server: 196.240.125.12
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: api-v2-6b09ce88.vmagnum.win
-- name: 🇳🇱 youneed vless nl.alpheratzz.org:8443
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: api-v1-6b09ce88.vmagnum.win
-  alpn:
-  - h2
-- name: '🇫🇷 youneed vless ov-france1.09vpn.com:80 #2'
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+    short-id: a44ff7d2e80213c2
+- name: 🇫🇷 youneed vless ov-france1.09vpn.com:80
   type: vless
   server: ov-france1.09vpn.com
   port: 80
@@ -3389,22 +3368,330 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇮🇹 youneed vless 82.118.16.189:443
+- name: 🇷🇺 youneed vless 196.240.125.18:8443
   type: vless
-  server: 82.118.16.189
+  server: 196.240.125.18
+  port: 8443
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: api-v1-6b0eb825.vmagnum.win
+- name: 🇩🇪 youneed vless 230f3cg.nl22.h1clayd.shop:443
+  type: vless
+  server: 230f3cg.nl22.h1clayd.shop
   port: 443
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  servername: 230f3cg.nl22.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: EEayhttEF7IN1mW93BA8WSrHU_UFW1PfxUCwSR1j-CE
+    short-id: 318f411330b7bdfd
+  network: grpc
+  grpc-opts:
+    grpc-service-name: d82a55782c0f
+- name: 🇨🇭 youneed vless 194.147.173.117:443
+  type: vless
+  server: 194.147.173.117
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  encryption: none
+  tls: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇫🇮 youneed vless 77.90.161.15:443
+  type: vless
+  server: 77.90.161.15
+  port: 443
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  encryption: none
+  tls: true
+  servername: help-b8i3.saffronheath.org
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: youneed vless 104.18.153.10:443
+  type: vless
+  server: 104.18.153.10
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  encryption: none
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇺🇸 youneed vless 2.24.124.64:443
+  type: vless
+  server: 2.24.124.64
+  port: 443
+  uuid: 719b9354-45e2-4718-8709-d965b64554db
   encryption: none
   tls: true
   flow: xtls-rprx-vision
   servername: www.cloudflare.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
-- name: 🇺🇸 youneed vless 15.204.97.198:23576
+    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
+    short-id: 9f1fc5a631ef3126
+- name: 🇺🇸 youneed vless 169.40.42.231:443
   type: vless
-  server: 15.204.97.198
+  server: 169.40.42.231
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  skip-cert-verify: true
+  client-fingerprint: ios
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+- name: 🇫🇷 youneed vless ww3.levikogjgfdd.ir:443
+  type: vless
+  server: ww3.levikogjgfdd.ir
+  port: 443
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: passport.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+- name: 🇳🇱 youneed vless leviko-nl5056.shopingggg.ir:443
+  type: vless
+  server: leviko-nl5056.shopingggg.ir
+  port: 443
+  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: s2.frenchymyrsep.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
+    short-id: b725584749527b07
+- name: 🇩🇪 youneed vless leviko-de6079.shopingggg.ir:443
+  type: vless
+  server: leviko-de6079.shopingggg.ir
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: node-de.webstealing.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+- name: 🇵🇱 youneed vless lesson15.schoolpizorbz.xyz:443
+  type: vless
+  server: lesson15.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson15.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+- name: 🇺🇸 youneed vless www.zoom.us:443
+  type: vless
+  server: www.zoom.us
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  encryption: none
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇭🇰 youneed vless 156.245.236.104:59317
+  type: vless
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇷🇴 youneed vless 13.141.36.10:443
+  type: vless
+  server: 13.141.36.10
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: '🇷🇴 youneed vless 13.141.36.10:443 #2'
+  type: vless
+  server: 13.141.36.10
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: 🇺🇸 youneed vless 162.35.101.177:443
+  type: vless
+  server: 162.35.101.177
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- name: 🇳🇱 youneed vless 79.182.39.135:443
+  type: vless
+  server: 79.182.39.135
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: 🇵🇱 youneed vless leviko-pl1122.shopingggg.ir:443
+  type: vless
+  server: leviko-pl1122.shopingggg.ir
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lesson15.schoolpizorbz.xyz
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+- name: 🇺🇸 youneed vless 154.9.227.100:443
+  type: vless
+  server: 154.9.227.100
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  encryption: none
+  tls: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+- name: 🇧🇬 youneed vless 195.123.226.21:443
+  type: vless
+  server: 195.123.226.21
+  port: 443
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+- name: '🇳🇱 youneed vless 87.199.205.28:443 #2'
+  type: vless
+  server: 87.199.205.28
+  port: 443
+  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: vkvd754.okcdn.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
+    short-id: ef1d3554c652a436
+- name: 🇺🇸 youneed vless 169.40.42.168:443
+  type: vless
+  server: 169.40.42.168
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: yahoo.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+- name: 🇺🇸 youneed vless 185.95.231.156:443
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+- name: 🇳🇱 youneed vless 86.54.28.75:443
+  type: vless
+  server: 86.54.28.75
+  port: 443
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+  encryption: none
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
+- name: 🇧🇷 youneed vless platform109.golnamakcert.top:80
+  type: vless
+  server: platform109.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /platform109
+    headers:
+      Host: platform109.halalkhor.info
+- name: 🇳🇱 youneed vless 51.158.206.26:23576
+  type: vless
+  server: 51.158.206.26
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   encryption: none
@@ -3428,61 +3715,9 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.12:23576
-  type: vless
-  server: 51.158.206.12
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
 - name: 🇳🇱 youneed vless 51.158.206.34:23576
   type: vless
   server: 51.158.206.34
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.87:23576
-  type: vless
-  server: 51.158.206.87
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.93:23576
-  type: vless
-  server: 51.158.206.93
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.97:23576
-  type: vless
-  server: 51.158.206.97
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   encryption: none
@@ -3557,56 +3792,6 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: 🇺🇸 youneed vless 199.7.140.201:443
-  type: vless
-  server: 199.7.140.201
-  port: 443
-  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
-  encryption: none
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
-- name: 🇳🇱 youneed vless 51.158.206.86:23576
-  type: vless
-  server: 51.158.206.86
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: youneed vless 188.114.97.1:443
-  type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
-  encryption: none
-  tls: true
-  servername: orc.a56.me
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
-- name: 🇰🇷 youneed vless 47.80.19.173:2053
-  type: vless
-  server: 47.80.19.173
-  port: 2053
-  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms
-    short-id: 3c4041d3
 - name: 🇧🇷 youneed vless 108.158.198.2:443
   type: vless
   server: 108.158.198.2
@@ -3622,204 +3807,6 @@ proxies:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- name: 🇷🇺 youneed vless 196.240.125.245:8443
-  type: vless
-  server: 196.240.125.245
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: api-v1-6b09ce88.vmagnum.win
-  alpn:
-  - h2
-- name: 🇸🇬 youneed vless 139.162.27.96:2096
-  type: vless
-  server: 139.162.27.96
-  port: 2096
-  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
-  encryption: none
-  tls: true
-  servername: free-server.techsonic.dev
-  network: ws
-  ws-opts:
-    path: /free-server.techsonic.dev
-    headers:
-      Host: free-server.techsonic.dev
-- name: 🇷🇺 youneed vless 213.183.53.49:8465
-  type: vless
-  server: 213.183.53.49
-  port: 8465
-  uuid: 9708a7c5-cf08-454c-bde8-c2100d854b56
-  encryption: none
-  tls: true
-  servername: packs.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇸🇬 youneed vless 172.104.48.162:443
-  type: vless
-  server: 172.104.48.162
-  port: 443
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: 9360f0d0
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇪🇪 youneed vless 8a2e72t.nl20.h1clayd.shop:443
-  type: vless
-  server: 8a2e72t.nl20.h1clayd.shop
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: 8a2e72t.nl20.h1clayd.shop
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: 8d0d0679f42ffd98
-- name: 🇯🇵 youneed vless 172.237.14.205:443
-  type: vless
-  server: 172.237.14.205
-  port: 443
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 youneed vless 172.236.231.45:443
-  type: vless
-  server: 172.236.231.45
-  port: 443
-  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
-    short-id: 8353867a
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇱🇻 youneed vless 94.183.234.245:443
-  type: vless
-  server: 94.183.234.245
-  port: 443
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.bing.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-- name: 🇸🇬 youneed vless 172.104.48.194:443
-  type: vless
-  server: 172.104.48.194
-  port: 443
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: b0af872e
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇫🇮 youneed vless 201.58.176.19:443
-  type: vless
-  server: 201.58.176.19
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-- name: 🇮🇪 youneed vless 83.141.73.90:443
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-- name: 🇫🇮 youneed vless 83.143.112.79:443
-  type: vless
-  server: 83.143.112.79
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-- name: 🇯🇵 youneed vless 172.237.27.143:443
-  type: vless
-  server: 172.237.27.143
-  port: 443
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇷🇴 youneed vless 46.28.67.55:443
-  type: vless
-  server: 46.28.67.55
-  port: 443
-  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
-    short-id: d06d78e974491b6e
 - name: 🇬🇧 youneed vless 136.176.68.34:443
   type: vless
   server: 136.176.68.34
@@ -3833,40 +3820,6 @@ proxies:
   reality-opts:
     public-key: Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo
     short-id: a6040129ad7f4b74
-- name: '🇫🇷 youneed vless 136.148.83.70:443 #2'
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  encryption: none
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: 🇳🇱 youneed vless 51.158.206.8:23576
-  type: vless
-  server: 51.158.206.8
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.98:23576
-  type: vless
-  server: 51.158.206.98
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
 - name: 🇫🇷 youneed vless 152.228.139.33:35108
   type: vless
   server: 152.228.139.33
@@ -3882,78 +3835,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-common3
-- name: 🇺🇸 youneed vless 156.229.167.109:8443
-  type: vless
-  server: 156.229.167.109
-  port: 8443
-  uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
-  encryption: none
-  tls: true
-  servername: github.githubassets.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
-    short-id: 4ad2e4e660550e43
-- name: 🇯🇵 youneed vless 139.162.91.224:443
-  type: vless
-  server: 139.162.91.224
-  port: 443
-  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
-    short-id: e5b03494
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 youneed vless 172.104.86.181:443
-  type: vless
-  server: 172.104.86.181
-  port: 443
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ujYDprigWFLxcj4BtitDNa-hoPjIbpSzrnEcqp3cgjk
-    short-id: c8559ca1
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 youneed vless 139.162.101.74:443
-  type: vless
-  server: 139.162.101.74
-  port: 443
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-    short-id: 7e1e09f4
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 youneed vless 139.162.91.228:443
-  type: vless
-  server: 139.162.91.228
-  port: 443
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
-  network: ws
-  ws-opts:
-    path: /ws
 - name: 🇯🇵 youneed vless 139.162.91.247:443
   type: vless
   server: 139.162.91.247
@@ -3969,36 +3850,6 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: '🇯🇵 youneed vless 172.237.27.143:443 #2'
-  type: vless
-  server: 172.237.27.143
-  port: 443
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 youneed vless 172.238.18.103:443
-  type: vless
-  server: 172.238.18.103
-  port: 443
-  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: BDt3yJpYIovC6b1iJF2h8qH4LfQAoSC0u3iVa0cFeSM
-    short-id: 6ff775ae
-  network: ws
-  ws-opts:
-    path: /ws
 - name: 🇯🇵 youneed vless 172.105.197.24:443
   type: vless
   server: 172.105.197.24
@@ -4011,111 +3862,6 @@ proxies:
   reality-opts:
     public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
     short-id: 772bef67
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 youneed vless 172.105.203.15:443
-  type: vless
-  server: 172.105.203.15
-  port: 443
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
-    short-id: 0784b134
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇯🇵 youneed vless 172.237.14.205:443 #2'
-  type: vless
-  server: 172.237.14.205
-  port: 443
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇯🇵 youneed vless 172.237.14.142:443
-  type: vless
-  server: 172.237.14.142
-  port: 443
-  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
-    short-id: 6093f81a
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇸🇬 youneed vless 139.162.20.241:443
-  type: vless
-  server: 139.162.20.241
-  port: 443
-  uuid: 7f0270f9-1abc-4c4f-960d-0a23e32f1eb8
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o
-    short-id: 640c807d
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇸🇬 youneed vless 172.104.48.194:443 #2'
-  type: vless
-  server: 172.104.48.194
-  port: 443
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: b0af872e
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇸🇬 youneed vless 172.104.48.162:443 #2'
-  type: vless
-  server: 172.104.48.162
-  port: 443
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: 9360f0d0
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇸🇬 youneed vless 172.104.186.185:443
-  type: vless
-  server: 172.104.186.185
-  port: 443
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
   network: ws
   ws-opts:
     path: /ws
@@ -4149,126 +3895,6 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇺🇸 youneed vless 172.235.36.11:443
-  type: vless
-  server: 172.235.36.11
-  port: 443
-  uuid: a15c47e7-0d24-4e82-a759-891d0e951a01
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lhkyTN5zj2bK7HhMVfer5RoDz0K67YK8VyiiK8TvkEE
-    short-id: afc7874d
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.233.142.149:443
-  type: vless
-  server: 172.233.142.149
-  port: 443
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.236.233.130:443
-  type: vless
-  server: 172.236.233.130
-  port: 443
-  uuid: a663dc28-28dc-4f97-9665-6ac215c8e567
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 4wXbhUoSy9s9bGy9PaK18XVTTw3wXkBDjEusiMHaMB4
-    short-id: '53908445'
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.236.227.60:443
-  type: vless
-  server: 172.236.227.60
-  port: 443
-  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-    short-id: 664c1530
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.235.49.52:443
-  type: vless
-  server: 172.235.49.52
-  port: 443
-  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
-    short-id: 270d474c
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.236.238.71:443
-  type: vless
-  server: 172.236.238.71
-  port: 443
-  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
-    short-id: 2419337b
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.233.139.212:443
-  type: vless
-  server: 172.233.139.212
-  port: 443
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 youneed vless 172.235.53.103:443
-  type: vless
-  server: 172.235.53.103
-  port: 443
-  uuid: 38ae2bc6-577c-4e0a-b49c-81c44a0b4383
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: YS1T3hKkZSWZBej5I1O2s3QQ-jf5JOAY24EZbp9faX8
-    short-id: 60e39a7e
-  network: ws
-  ws-opts:
-    path: /ws
 - name: 🇺🇸 youneed vless 172.235.51.71:443
   type: vless
   server: 172.235.51.71
@@ -4281,21 +3907,6 @@ proxies:
   reality-opts:
     public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
     short-id: 4bf84b30
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇺🇸 youneed vless 172.236.231.45:443 #2'
-  type: vless
-  server: 172.236.231.45
-  port: 443
-  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
-    short-id: 8353867a
   network: ws
   ws-opts:
     path: /ws
@@ -4314,83 +3925,6 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇳🇱 youneed vless 130.12.242.106:443
-  type: vless
-  server: 130.12.242.106
-  port: 443
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: deepl.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
-- name: '🇯🇵 youneed vless 172.104.86.181:443 #2'
-  type: vless
-  server: 172.104.86.181
-  port: 443
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ujYDprigWFLxcj4BtitDNa-hoPjIbpSzrnEcqp3cgjk
-    short-id: c8559ca1
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.236.238.71:443 #2'
-  type: vless
-  server: 172.236.238.71
-  port: 443
-  uuid: 10c27b32-441b-4e73-9987-33b66298ca50
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: pdd8WbKVyeQOAGdDTzBxRGdote46rGljB7ZSuUsTAhw
-    short-id: 2419337b
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇯🇵 youneed vless 139.162.101.74:443 #2'
-  type: vless
-  server: 139.162.101.74
-  port: 443
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-    short-id: 7e1e09f4
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇰🇷 youneed vless w.fugui.us:443
-  type: vless
-  server: w.fugui.us
-  port: 443
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: w.fugui.us
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
 - name: '🇺🇸 youneed vless 172.236.241.130:443 #2'
   type: vless
   server: 172.236.241.130
@@ -4403,40 +3937,6 @@ proxies:
   reality-opts:
     public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
     short-id: 51ecfe9e
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇯🇵 youneed vless 172.237.14.142:443 #2'
-  type: vless
-  server: 172.237.14.142
-  port: 443
-  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
-    short-id: 6093f81a
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.235.53.103:443 #2'
-  type: vless
-  server: 172.235.53.103
-  port: 443
-  uuid: 38ae2bc6-577c-4e0a-b49c-81c44a0b4383
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: YS1T3hKkZSWZBej5I1O2s3QQ-jf5JOAY24EZbp9faX8
-    short-id: 60e39a7e
   network: ws
   ws-opts:
     path: /ws
@@ -4459,23 +3959,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.236.227.60:443 #2'
-  type: vless
-  server: 172.236.227.60
-  port: 443
-  uuid: 3c8a110d-f04d-4f0e-9579-fd00631b8830
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: BHBzo_I0M-sChoOqTyOczYBP8l1L_dkmB6u3ijAOaGo
-    short-id: 664c1530
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - name: '🇺🇸 youneed vless 172.233.129.172:443 #2'
   type: vless
   server: 172.233.129.172
@@ -4488,23 +3971,6 @@ proxies:
   reality-opts:
     public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
     short-id: 5818adc3
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.233.142.149:443 #2'
-  type: vless
-  server: 172.233.142.149
-  port: 443
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
   network: ws
   ws-opts:
     path: /ws
@@ -4561,57 +4027,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.235.36.11:443 #2'
-  type: vless
-  server: 172.235.36.11
-  port: 443
-  uuid: a15c47e7-0d24-4e82-a759-891d0e951a01
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lhkyTN5zj2bK7HhMVfer5RoDz0K67YK8VyiiK8TvkEE
-    short-id: afc7874d
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.236.233.130:443 #2'
-  type: vless
-  server: 172.236.233.130
-  port: 443
-  uuid: a663dc28-28dc-4f97-9665-6ac215c8e567
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 4wXbhUoSy9s9bGy9PaK18XVTTw3wXkBDjEusiMHaMB4
-    short-id: '53908445'
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.233.139.212:443 #2'
-  type: vless
-  server: 172.233.139.212
-  port: 443
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - name: 🇯🇵 youneed vless 139.162.91.182:443
   type: vless
   server: 139.162.91.182
@@ -4629,99 +4044,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '🇯🇵 youneed vless 172.105.203.15:443 #2'
-  type: vless
-  server: 172.105.203.15
-  port: 443
-  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
-    short-id: 0784b134
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇪🇸 youneed vless 196.245.52.187:443
-  type: vless
-  server: 196.245.52.187
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  encryption: none
-  tls: true
-  servername: 04535dt.us8.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
-- name: '🇯🇵 youneed vless 172.238.18.103:443 #2'
-  type: vless
-  server: 172.238.18.103
-  port: 443
-  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: BDt3yJpYIovC6b1iJF2h8qH4LfQAoSC0u3iVa0cFeSM
-    short-id: 6ff775ae
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇯🇵 youneed vless 139.162.91.224:443 #2'
-  type: vless
-  server: 139.162.91.224
-  port: 443
-  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
-    short-id: e5b03494
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇺🇸 youneed vless 172.235.49.52:443 #2'
-  type: vless
-  server: 172.235.49.52
-  port: 443
-  uuid: ff5fc681-8548-4621-87d1-6b123db48f64
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Md-qJgtcKVbuLuwCX8r-VZnfKq3z_3CtyPt3CRcqdQE
-    short-id: 270d474c
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 youneed vless 148.135.86.162:10000
-  type: vless
-  server: 148.135.86.162
-  port: 10000
-  uuid: 327b1113-049e-4256-8d72-8815643dbb65
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: addons.mozilla.org
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
-    short-id: a1b2c3d4
 - name: 🇸🇬 youneed vless 5.34.177.164:443
   type: vless
   server: 5.34.177.164
@@ -4748,158 +4070,6 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: 🇺🇸 youneed vless 46.29.255.123:59539
-  type: vless
-  server: 46.29.255.123
-  port: 59539
-  uuid: 30572b57-f5ab-4eb8-82d4-a24d399b99f6
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: cloudflare-dns.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ
-- name: 🇳🇱 youneed vless 51.158.206.19:23576
-  type: vless
-  server: 51.158.206.19
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇳🇱 youneed vless 51.158.206.20:23576 #2'
-  type: vless
-  server: 51.158.206.20
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: 🇳🇱 youneed vless 51.158.206.25:23576
-  type: vless
-  server: 51.158.206.25
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: 🇳🇱 youneed vless 51.158.206.29:23576
-  type: vless
-  server: 51.158.206.29
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇳🇱 youneed vless 51.158.206.87:23576 #2'
-  type: vless
-  server: 51.158.206.87
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: 🇳🇱 youneed vless 51.158.206.96:23576
-  type: vless
-  server: 51.158.206.96
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇸🇬 youneed vless 139.162.20.241:443 #2'
-  type: vless
-  server: 139.162.20.241
-  port: 443
-  uuid: 7f0270f9-1abc-4c4f-960d-0a23e32f1eb8
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o
-    short-id: 640c807d
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇸🇬 youneed vless 172.104.186.185:443 #2'
-  type: vless
-  server: 172.104.186.185
-  port: 443
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇯🇵 youneed vless 139.162.91.228:443 #2'
-  type: vless
-  server: 139.162.91.228
-  port: 443
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇵🇱 youneed vless 82.118.22.161:443
-  type: vless
-  server: 82.118.22.161
-  port: 443
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
 - name: 🇺🇸 youneed vless 169.40.42.90:443
   type: vless
   server: 169.40.42.90
@@ -4913,19 +4083,6 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: 🇳🇱 youneed vless 51.158.206.103:23576
-  type: vless
-  server: 51.158.206.103
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
 - name: 🇬🇧 youneed vless 82.39.171.12:443
   type: vless
   server: 82.39.171.12
@@ -4939,27 +4096,6 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: '🇫🇷 youneed vless 136.148.83.71:443 #2'
-  type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  encryption: none
-  tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  skip-cert-verify: true
-- name: 🇺🇸 youneed vless 159.89.87.21:28190
-  type: vless
-  server: 159.89.87.21
-  port: 28190
-  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: aws.amazon.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
 - name: 🇰🇿 youneed vless 109.248.170.119:13447
   type: vless
   server: 109.248.170.119
@@ -4972,20 +4108,7 @@ proxies:
   reality-opts:
     public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
     short-id: '83'
-- name: 🇺🇸 youneed vless 15.204.97.216:23576
-  type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇺🇸 youneed vless 216.106.185.158:443 #2'
+- name: 🇺🇸 youneed vless 216.106.185.158:443
   type: vless
   server: 216.106.185.158
   port: 443
@@ -4994,46 +4117,6 @@ proxies:
   tls: true
   servername: kuruish.org
   skip-cert-verify: true
-- name: 🇺🇸 youneed vless 169.40.42.229:443
-  type: vless
-  server: 169.40.42.229
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-- name: 🇺🇸 youneed vless 169.40.42.231:443
-  type: vless
-  server: 169.40.42.231
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: yahoo.com
-  skip-cert-verify: true
-  client-fingerprint: ios
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-- name: 🇺🇸 youneed vless 15.204.97.214:23576
-  type: vless
-  server: 15.204.97.214
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
 - name: 🇺🇸 youneed vless 45.138.100.248:10443
   type: vless
   server: 45.138.100.248
@@ -5054,19 +4137,6 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: 🇺🇸 youneed vless 15.204.97.197:23576
-  type: vless
-  server: 15.204.97.197
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
 - name: 🇧🇾 youneed vless 178.172.227.124:14430
   type: vless
   server: 178.172.227.124
@@ -5077,19 +4147,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇺🇸 youneed vless ww13.levikogjgfdd.ir:23576
-  type: vless
-  server: ww13.levikogjgfdd.ir
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
 - name: '🇦🇪 youneed vless 95.174.68.188:14430 #2'
   type: vless
   server: 95.174.68.188
@@ -5126,40 +4183,6 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: 🇺🇸 youneed vless 172.235.40.143:443
-  type: vless
-  server: 172.235.40.143
-  port: 443
-  uuid: 44fd6b93-9cc5-4ca1-9c2d-77a6497eaf7c
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JbbnGIAzXawujJHGI4QWdKMGDi01uSjyasC3VhpMMQU
-    short-id: f0d46c7f
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 youneed vless 172.239.67.142:443
-  type: vless
-  server: 172.239.67.142
-  port: 443
-  uuid: b0d814b5-7232-4fe9-9ce9-e552c9abbae8
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs
-    short-id: ba356a45
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - name: 🇺🇸 youneed vless 172.235.50.209:443
   type: vless
   server: 172.235.50.209
@@ -5177,23 +4200,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 youneed vless 172.105.212.91:443
-  type: vless
-  server: 172.105.212.91
-  port: 443
-  uuid: 1f08d52f-126e-46e3-929a-4b6a58e21168
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: jb8kqeM_3z0NW3huxWLD0ma2eUCFRsiwapF9I_O3Ei8
-    short-id: '17676229'
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - name: 🇯🇵 youneed vless 139.162.91.137:443
   type: vless
   server: 139.162.91.137
@@ -5206,125 +4212,6 @@ proxies:
   reality-opts:
     public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
     short-id: 0c0c806b
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 youneed vless 172.233.139.98:443
-  type: vless
-  server: 172.233.139.98
-  port: 443
-  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
-    short-id: 4d3f31a1
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 youneed vless 172.236.239.126:443
-  type: vless
-  server: 172.236.239.126
-  port: 443
-  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
-    short-id: 357a37e1
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 youneed vless 172.105.216.21:443
-  type: vless
-  server: 172.105.216.21
-  port: 443
-  uuid: 76f1ce49-bcea-4680-b9ef-16592269445b
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Mjv5qe_CrvfHdVwgtyqYbqPesZ-1oko2XYg3dguzvxg
-    short-id: c29f9af4
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 youneed vless 139.162.91.200:443
-  type: vless
-  server: 139.162.91.200
-  port: 443
-  uuid: 847bdd83-9e2f-4708-81ed-729a2ca6eeec
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -g20lzrrmgQb5wbq0vJ2OkZo_-j4KcFq_JDGVp5n_TQ
-    short-id: 7bae4b22
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 youneed vless 172.104.105.212:443
-  type: vless
-  server: 172.104.105.212
-  port: 443
-  uuid: e8212bb6-b962-4c68-83e6-c2dbc81829a0
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: kiBL725AePA3-FPNDKwUgMrolmGl_P8YBRAwFj-_yzM
-    short-id: cdfc4883
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 youneed vless 139.162.91.232:443
-  type: vless
-  server: 139.162.91.232
-  port: 443
-  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
-    short-id: dee2fdee
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 youneed vless 172.104.186.205:443
-  type: vless
-  server: 172.104.186.205
-  port: 443
-  uuid: eafa7d0d-db1c-4c91-8fd8-587cd218008e
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: dT50iKOzQz2utAi1tcwsU86hbaS78JeDY_xST0nP5D4
-    short-id: aea01663
   network: ws
   ws-opts:
     path: /ws
@@ -5401,7 +4288,7 @@ proxies:
   reality-opts:
     public-key: G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY
     short-id: 91af08b1ce1f
-- name: '🇺🇸 youneed vless 169.40.42.229:443 #2'
+- name: 🇺🇸 youneed vless 169.40.42.229:443
   type: vless
   server: 169.40.42.229
   port: 443
@@ -5415,63 +4302,6 @@ proxies:
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: '🇺🇸 youneed vless 15.204.97.198:23576 #2'
-  type: vless
-  server: 15.204.97.198
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  encryption: none
-  tls: true
-  flow: xtls-rprx-vision
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-- name: '🇯🇵 youneed vless 139.162.91.232:443 #2'
-  type: vless
-  server: 139.162.91.232
-  port: 443
-  uuid: ea2e7ce8-60c3-4fab-945c-6ae3e0066c3b
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bApi9lB94L-fIb5WoLVR_0WPknU6tICCFoiiWgD_73c
-    short-id: dee2fdee
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇯🇵 youneed vless 172.105.216.21:443 #2'
-  type: vless
-  server: 172.105.216.21
-  port: 443
-  uuid: 76f1ce49-bcea-4680-b9ef-16592269445b
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Mjv5qe_CrvfHdVwgtyqYbqPesZ-1oko2XYg3dguzvxg
-    short-id: c29f9af4
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇸🇬 youneed vless 104.64.220.146:443
-  type: vless
-  server: 104.64.220.146
-  port: 443
-  uuid: 11886a0b-d569-44a7-8528-0b48177fa113
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 07e5ZGvObCUIVikDEW8K_8irTCJ4De5TStBGfa0A7nY
-    short-id: f111471a
-  network: ws
-  ws-opts:
-    path: /ws
 - name: '🇯🇵 youneed vless 139.162.91.182:443 #2'
   type: vless
   server: 139.162.91.182
@@ -5484,36 +4314,6 @@ proxies:
   reality-opts:
     public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
     short-id: db1a5f5e
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇺🇸 youneed vless 172.239.67.142:443 #2'
-  type: vless
-  server: 172.239.67.142
-  port: 443
-  uuid: b0d814b5-7232-4fe9-9ce9-e552c9abbae8
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Knpni0SBmL6d1nGWtqmHRDsOQvQxcD2Wd0eOf2KZtgs
-    short-id: ba356a45
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇺🇸 youneed vless 172.236.239.126:443 #2'
-  type: vless
-  server: 172.236.239.126
-  port: 443
-  uuid: 6b4861de-7316-4a5a-bc45-0cbd8bf97eab
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SJAHlQal4h4gy7BFInw13ute3ZM49kXMWCkJj3F4tW0
-    short-id: 357a37e1
   network: ws
   ws-opts:
     path: /ws
@@ -5532,36 +4332,6 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: '🇺🇸 youneed vless 172.233.139.98:443 #2'
-  type: vless
-  server: 172.233.139.98
-  port: 443
-  uuid: 62b5a30a-89de-4da7-b1c0-08abfad0cd1d
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZtWVf2gAix3etGziWVZ9apsWfWb5UOepCWQqVyIGxHI
-    short-id: 4d3f31a1
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '🇯🇵 youneed vless 172.104.105.212:443 #2'
-  type: vless
-  server: 172.104.105.212
-  port: 443
-  uuid: e8212bb6-b962-4c68-83e6-c2dbc81829a0
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: kiBL725AePA3-FPNDKwUgMrolmGl_P8YBRAwFj-_yzM
-    short-id: cdfc4883
-  network: ws
-  ws-opts:
-    path: /ws
 - name: '🇯🇵 youneed vless 139.162.91.137:443 #2'
   type: vless
   server: 139.162.91.137
@@ -5577,44 +4347,12 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇯🇵 youneed vless 139.162.91.192:443
-  type: vless
-  server: 139.162.91.192
+- name: 🇺🇸 youneed trojan 12.217.32.106:443
+  type: trojan
+  server: 12.217.32.106
   port: 443
-  uuid: 892f8744-865e-4ce3-b512-fcafca9597c9
-  encryption: none
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6dpjM9SIHaLRZx-5ty1c4SrYVHCL2U-7D5bf1SEpiRo
-    short-id: 08e9ff3f
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: youneed trojan 104.18.35.86:2096
-  type: trojan
-  server: 104.18.35.86
-  port: 2096
-  password: '123456'
-  sni: 321dfbc6.uir-9i6.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 321dfbc6.uir-9i6.pages.dev
-- name: 🇷🇺 youneed trojan msl-fl-100.marshonet.store:8228
-  type: trojan
-  server: msl-fl-100.marshonet.store
-  port: 8228
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  sni: msl-fl-100.marshonet.store
-  skip-cert-verify: true
-  alpn:
-  - h2
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  sni: a7x2a06a22.boredgamings.xyz
 - name: 🇸🇪 youneed hysteria2 50.7.38.243:443
   type: hysteria2
   server: 50.7.38.243

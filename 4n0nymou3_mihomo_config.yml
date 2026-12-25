@@ -1,7 +1,12 @@
 # ==============================================================================
 #  ⚡ MIHOMO // HYPER-CORE DUAL-SYNC ARCHITECTURE (v2026.11)
 #  Providers    : 4n0nymou3 + WhiteDNS (Daily Auto-Update)
-#  Engine Spec  : Mihomo (Clash.Meta) v1.18+ | TUN + uTLS + DoH/H3 + MRS Rules
+#  Engine Spec  : Mihomo (Clash.Meta) v1.19+ | TUN + uTLS + DoH/H3 + MRS Rules + NTP
+#  [v3 · CHINA] : AliDNS+DNSPod (direct/bootstrap) · WhiteDNS (proxied) · CN→DIRECT rules · country BEST-PING · NTP
+#  [COMPAT NOTE] Clash Verge / Verge Rev / FlClash / Mihomo Party / Clash Meta for Android / Karing
+#                လို့ Mihomo-core အခြေပြု Client တွေမှာ ဒီ File တစ်ခုလုံး (providers + groups + rules) သုံးနိုင်ပါတယ်။
+#                Hiddify / Shadowrocket / Happ / INCY က proxy-providers ကို မဖတ်တာကြောင့်
+#                provider URL (clash_configs_tested.yaml) ကို Subscription အဖြစ် တိုက်ရိုက်ထည့်ပါ။
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
@@ -19,8 +24,8 @@ ipv6: false
 # Connection & Latency Optimization
 unified-delay: true
 tcp-concurrent: true
-find-process-mode: strict
-global-client-fingerprint: chrome
+find-process-mode: 'off'   # [v2] PROCESS rule မသုံးလို့ CPU သက်သာအောင် off
+# global-client-fingerprint: chrome   # [v2] Mihomo နောက်ဆုံး version တွေမှာ ဖယ်ရှားပြီး (error log ရှောင်ရန်) — node တစ်ခုချင်း client-fingerprint ကို feed ကပေးသည်
 keep-alive-idle: 600
 keep-alive-interval: 15
 
@@ -35,9 +40,9 @@ profile:
   store-fake-ip: true
 
 # GeoData Auto-Sync Engine
-geodata-mode: true
+geodata-mode: false   # 🔴 [FIXED No.3] RULE-SET (MRS) ပဲ သုံးတာမို့ geodata ပိတ် (RAM + download သက်သာ)
 geodata-loader: memconservative
-geo-auto-update: true
+geo-auto-update: false   # 🔴 [FIXED No.3]
 geo-update-interval: 24
 geox-url:
   geoip: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat"
@@ -46,10 +51,20 @@ geox-url:
   asn: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb"
 
 # ------------------------------------------------------------------------------
+# [01b] NTP TIME SYNC (TLS / Reality / Hysteria2 clock-skew protection)
+# ------------------------------------------------------------------------------
+ntp:
+  enable: true
+  write-to-system: false
+  server: time.cloudflare.com
+  port: 123
+  interval: 30
+
+# ------------------------------------------------------------------------------
 # [02] TUN VIRTUAL NIC (SYSTEM-WIDE ZERO-LEAK TUNNEL)
 # ------------------------------------------------------------------------------
 tun:
-  enable: true
+  enable: false   # [COMPAT] TUN ကို Client ရဲ့ TUN/VPN Mode switch ကနေ ဖွင့်ပါ (Admin/VpnService permission မလိုအောင်)
   stack: mixed
   auto-route: true
   auto-redirect: true
@@ -70,7 +85,7 @@ dns:
   use-hosts: true
   use-system-hosts: false
   respect-rules: true
-  listen: 0.0.0.0:1053
+  listen: 127.0.0.1:1053   # [COMPAT] 0.0.0.0 -> 127.0.0.1 (LAN မှာ DNS မဖွင့်ပေးမိစေရန်၊ Port bind error ကာကွယ်ရန်)
   ipv6: false
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
@@ -89,21 +104,34 @@ dns:
     - '+.ntp.org'
     - 'stun.*.*'
     - 'stun.*.*.*'
+  # [v3 · CHINA] bootstrap — plain IP သာ၊ ပြည်တွင်း resolver ကို အရင်ထား (8.8.8.8 က တရုတ်မှာ မကြာခဏ ပိတ်/မှားတတ်)
   default-nameserver:
+    - 95.85.95.85   # 🔴 [DNS ADD] Ko ပေးတဲ့ bootstrap DNS
+    - 2.56.220.2   # 🔴 [DNS ADD]
+    - 223.5.5.5                                   # AliDNS
+    - 119.29.29.29                                # DNSPod (Tencent)
     - 1.1.1.1
     - 9.9.9.9
     - 8.8.8.8
+  # [v3] Proxy ဖြတ်သွားတဲ့ domain များ (respect-rules) — ပြည်ပ DoH ကို proxy ကနေ မေးသည်
   nameserver:
+    - https://gcoredns.com/dns-query   # 🔴 [DNS ADD]
+    - tls://gcoredns.com:853   # 🔴 [DNS ADD]
+    - https://jp.tiar.app/dns-query   # 🔴 [DNS ADD]
+    - tls://jp.tiar.app:853   # 🔴 [DNS ADD]
     - https://dns.cloudflare.com/dns-query
     - https://dns.google/dns-query
     - https://dns.quad9.net/dns-query
     - https://doh.opendns.com/dns-query
+    - https://doh.whitedns.workers.dev/dns-query
   proxy-server-nameserver:
+    - https://gcoredns.com/dns-query   # 🔴 [DNS ADD]
     - https://1.1.1.1/dns-query
     - https://dns.quad9.net/dns-query
-  direct-nameserver:
-    - https://1.1.1.1/dns-query
-    - https://dns.google/dns-query
+    - https://doh.whitedns.workers.dev/dns-query
+  direct-nameserver:   # 🔴 [FIXED No.1] နိုင်ငံခြား DoH အစား AliDNS+DNSPod DoH (CN domain DIRECT အတွက် CDN IP မှန်အောင်)
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
 
 # ------------------------------------------------------------------------------
 # [04] DEEP PACKET SNIFFER (TLS / HTTP / QUIC)
@@ -140,6 +168,7 @@ proxy-providers:
       interval: 300
       timeout: 5000
       lazy: true
+      expected-status: 204   # [v2] generate_204 ကို အတိအကျ စစ်
     override:
       udp: true
       additional-suffix: " [4n0]"
@@ -155,6 +184,7 @@ proxy-providers:
       interval: 300
       timeout: 5000
       lazy: true
+      expected-status: 204   # [v2] generate_204 ကို အတိအကျ စစ်
     override:
       udp: true
       additional-suffix: " [WD]"
@@ -166,7 +196,9 @@ proxy-groups:
   # === PRIMARY COMMAND ROUTERS ===
   - name: "⚡ CORE // GLOBAL"
     type: select
-    proxies:
+    proxies:   # 🔴 [FIXED No.6 + STABLE] Default = COUNTRY // PICK (ကိုယ်ရွေးတဲ့ နိုင်ငံ/IP ငြိမ်နေမယ်၊ auto မပြောင်း)
+      - "🌍 COUNTRY // PICK"
+      - "🌍 COUNTRY // BEST-PING"
       - "🚀 ENGINE // AUTO-FASTEST"
       - "🛰️ ENGINE // FAILOVER"
       - "⚖️ ENGINE // LB-HASH"
@@ -189,6 +221,40 @@ proxy-groups:
       - "🇨🇦 NODE // CA-AU-BR-ZA"
       - "🌐 NODE // OTHERS"
       - DIRECT
+
+  # === [v2] COUNTRY ROUTERS (ping အနည်းဆုံး နိုင်ငံကို Auto ရွေး / ကိုယ်တိုင်ရွေး) ===
+  - name: "🌍 COUNTRY // BEST-PING"
+    type: url-test
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    lazy: true
+    proxies:
+      - "🇺🇸 NODE // US"
+      - "🇸🇬 NODE // SG"
+      - "🇯🇵 NODE // JP"
+      - "🇭🇰 NODE // HK-TW-KR"
+      - "🇳🇱 NODE // NL"
+      - "🇩🇪 NODE // DE"
+      - "🇬🇧 NODE // GB-FR-CH"
+      - "🇪🇺 NODE // EU-REST"
+      - "🇨🇦 NODE // CA-AU-BR-ZA"
+
+  - name: "🌍 COUNTRY // PICK"
+    type: select
+    proxies:   # 🔴 [STABLE] Default = SG (ငြိမ်နေမယ်) — BEST-PING ကို အောက်ဆုံးရွှေ့ (auto ပြောင်းတာ မလိုချင်လို့)
+      - "🇸🇬 NODE // SG"
+      - "🇺🇸 NODE // US"
+      - "🇯🇵 NODE // JP"
+      - "🇹🇭 NODE // TH"
+      - "🇭🇰 NODE // HK-TW-KR"
+      - "🇳🇱 NODE // NL"
+      - "🇩🇪 NODE // DE"
+      - "🇬🇧 NODE // GB-FR-CH"
+      - "🇪🇺 NODE // EU-REST"
+      - "🇨🇦 NODE // CA-AU-BR-ZA"
+      - "🌐 NODE // OTHERS"
+      - "🌍 COUNTRY // BEST-PING"
 
   - name: "🧠 AI // MATRIX"
     type: select
@@ -231,7 +297,7 @@ proxy-groups:
   - name: "🚀 ENGINE // AUTO-FASTEST"
     type: url-test
     url: "https://www.gstatic.com/generate_204"
-    interval: 180
+    interval: 300   # 🔴 [FIXED No.6] health-check load လျှော့
     tolerance: 50
     lazy: true
     use:
@@ -241,7 +307,7 @@ proxy-groups:
   - name: "🛰️ ENGINE // FAILOVER"
     type: fallback
     url: "https://www.gstatic.com/generate_204"
-    interval: 180
+    interval: 300   # 🔴 [FIXED No.6] health-check load လျှော့
     lazy: true
     use:
       - 4n0nymou3_feed
@@ -296,7 +362,7 @@ proxy-groups:
     use:
       - 4n0nymou3_feed
       - whitedns_feed
-    exclude-type: "vmess|ss|ssr|trojan|hysteria|hysteria2|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"
+    exclude-type: "vmess|ss|ssr|shadowsocks|shadowsocksr|trojan|hysteria|hysteria2|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"   # [COMPAT] Mihomo က SS ကို "Shadowsocks" လို့ခေါ်လို့ ထပ်ထည့်
 
   - name: "🔥 PROTO // HYSTERIA2-QUIC"
     type: url-test
@@ -307,7 +373,7 @@ proxy-groups:
     use:
       - 4n0nymou3_feed
       - whitedns_feed
-    exclude-type: "vless|vmess|ss|ssr|trojan|hysteria|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"
+    exclude-type: "vless|vmess|ss|ssr|shadowsocks|shadowsocksr|trojan|hysteria|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"   # [COMPAT] Shadowsocks ထပ်ထည့်
 
   - name: "🛡️ PROTO // TROJAN-TLS"
     type: url-test
@@ -318,7 +384,7 @@ proxy-groups:
     use:
       - 4n0nymou3_feed
       - whitedns_feed
-    exclude-type: "vless|vmess|ss|ssr|hysteria|hysteria2|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"
+    exclude-type: "vless|vmess|ss|ssr|shadowsocks|shadowsocksr|hysteria|hysteria2|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"   # [COMPAT] Shadowsocks ထပ်ထည့်
 
   - name: "📦 PROTO // VMESS-SS"
     type: url-test
@@ -329,125 +395,81 @@ proxy-groups:
     use:
       - 4n0nymou3_feed
       - whitedns_feed
-    exclude-type: "vless|trojan|hysteria|hysteria2|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"
+    exclude-type: "vless|ssr|shadowsocksr|trojan|hysteria|hysteria2|tuic|wireguard|socks5|http|snell|anytls|mieru|ssh"   # 🔴 [FIXED No.5] ssr/http/socks5 ပါ ဖယ်ပြီး VMESS+SS သီးသန့်
 
   # === GEO-REGIONAL CLUSTERS (DUAL MATCH: FLAG + ISO CODE) ===
   - name: "🇺🇸 NODE // US"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇺🇸|\\bUS\\b|United States|USA)"
 
   - name: "🇸🇬 NODE // SG"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇸🇬|\\bSG\\b|Singapore)"
 
   - name: "🇯🇵 NODE // JP"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇯🇵|\\bJP\\b|Japan)"
 
   - name: "🇹🇭 NODE // TH"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇹🇭|\\bTH\\b|Thailand)"
 
   - name: "🇭🇰 NODE // HK-TW-KR"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇭🇰|🇹🇼|🇰🇷|\\bHK\\b|\\bTW\\b|\\bKR\\b|Hong Kong|Taiwan|Korea)"
 
   - name: "🇳🇱 NODE // NL"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇳🇱|\\bNL\\b|Netherlands)"
 
   - name: "🇩🇪 NODE // DE"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇩🇪|\\bDE\\b|Germany)"
 
   - name: "🇬🇧 NODE // GB-FR-CH"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇬🇧|🇫🇷|🇨🇭|\\bGB\\b|\\bUK\\b|\\bFR\\b|\\bCH\\b|United Kingdom|France|Switzerland)"
 
   - name: "🇪🇺 NODE // EU-REST"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇮🇹|🇫🇮|🇵🇱|🇷🇴|🇸🇪|🇪🇪|🇦🇹|🇧🇬|🇪🇸|🇮🇪|🇱🇻|\\bIT\\b|\\bFI\\b|\\bPL\\b|\\bRO\\b|\\bSE\\b|\\bEE\\b|\\bAT\\b|\\bBG\\b|\\bES\\b|\\bIE\\b|\\bLV\\b)"
 
   - name: "🇨🇦 NODE // CA-AU-BR-ZA"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
     filter: "(?i)(🇨🇦|🇦🇺|🇧🇷|🇿🇦|\\bCA\\b|\\bAU\\b|\\bBR\\b|\\bZA\\b|Canada|Australia|Brazil)"
 
   - name: "🌐 NODE // OTHERS"
-    type: url-test
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    tolerance: 80
-    lazy: true
+    type: select   # 🔴 [STABLE + MANUAL] url-test အစား select — node ကိုယ်တိုင်ရွေး၊ IP မပြောင်း
     use:
       - 4n0nymou3_feed
       - whitedns_feed
@@ -481,6 +503,30 @@ rule-providers:
     path: ./ruleset/ads_reject.mrs
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs"
 
+  openai:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/openai.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs"
+
+  claude:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/anthropic.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs"
+
+  gemini:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/google-gemini.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.mrs"
+
   ai_services:
     type: http
     behavior: domain
@@ -513,6 +559,22 @@ rule-providers:
     path: ./ruleset/telegram_domain.mrs
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"
 
+  cn_domain:   # [v3] တရုတ်ပြည်တွင်း domain → DIRECT
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    path: ./ruleset/cn_domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"
+
+  cn_ip:       # [v3] တရုတ်ပြည်တွင်း IP → DIRECT
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    path: ./ruleset/cn_ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"
+
   telegram_ip:
     type: http
     behavior: ipcidr
@@ -521,6 +583,7 @@ rule-providers:
     path: ./ruleset/telegram_ip.mrs
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"
 
+
 # ------------------------------------------------------------------------------
 # [08] DETERMINISTIC ROUTING PIPELINE
 # ------------------------------------------------------------------------------
@@ -528,9 +591,14 @@ rules:
   - RULE-SET,private_domain,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
   - RULE-SET,ads_reject,🛡️ SHIELD // ADBLOCK
+  - RULE-SET,openai,🧠 AI // MATRIX
+  - RULE-SET,claude,🧠 AI // MATRIX
+  - RULE-SET,gemini,🧠 AI // MATRIX
   - RULE-SET,ai_services,🧠 AI // MATRIX
   - RULE-SET,youtube,🎬 STREAM // MEDIA
   - RULE-SET,netflix,🎬 STREAM // MEDIA
   - RULE-SET,telegram_domain,⚡ CORE // GLOBAL
   - RULE-SET,telegram_ip,⚡ CORE // GLOBAL,no-resolve
+  - RULE-SET,cn_domain,DIRECT
+  - RULE-SET,cn_ip,DIRECT,no-resolve
   - MATCH,📡 FALLBACK // FINAL
